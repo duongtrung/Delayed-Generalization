@@ -1,0 +1,7 @@
+dataset,seed,standard_id,enlarged_id,both_completed,identical_indices,paired_initial_state,identical_final_sampler,enlarged_minus_standard_restricted_steps,enlarged_minus_standard_target_confirm,enlarged_minus_standard_target_confirm_seconds,enlarged_minus_standard_signed_delay,enlarged_minus_standard_final_score_balanced,enlarged_minus_standard_final_score_raw
+dermamnist,11,dermamnist-S1-seed11-9ca042b482,dermamnist-S3-seed11-84ea28c2e5,True,True,True,True,-400,-400,-36.06531137507409,,0.020230959516673863,-0.005976095617529875
+dermamnist,22,dermamnist-S1-seed22-8d7b748f1a,dermamnist-S3-seed22-ca90c8f102,True,True,True,True,-400,-400,-21.571352625032887,,-0.03263270343102287,-0.0239043824701195
+dermamnist,33,dermamnist-S1-seed33-4bdc9876d3,dermamnist-S3-seed33-1a4d18eb40,True,True,True,True,-900,-900,-24.295271833078004,,0.02688487982605625,0.01394422310756982
+pathmnist,11,pathmnist-S1-seed11-b4578141a6,pathmnist-S3-seed11-74ee2890c9,True,True,True,True,0,0,3.615782167064026,,0.0007990110170335019,0.002399040383846418
+pathmnist,22,pathmnist-S1-seed22-1a5cc253cb,pathmnist-S3-seed22-6e54eb551a,True,True,True,True,100,100,2.2909165419405326,,0.017295206586064538,0.01699320271891247
+pathmnist,33,pathmnist-S1-seed33-64c58fde8a,pathmnist-S3-seed33-9120e4796e,True,True,True,True,200,200,3.1947494170162827,,-0.006379605267983313,-0.009196321471411362

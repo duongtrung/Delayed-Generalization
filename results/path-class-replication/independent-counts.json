@@ -1,0 +1,8 @@
+{
+  "complete_runs": 16,
+  "primary_class_run_outcomes": 48,
+  "sensitivity_class_run_outcomes": 128,
+  "paired_seed_sets": 10,
+  "class_run_alarms": 48,
+  "all_exact": true
+}

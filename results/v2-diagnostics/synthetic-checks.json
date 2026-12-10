@@ -1,0 +1,121 @@
+{
+  "domain": "synthetic CPU diagnostics",
+  "two_coordinate_pulse": [
+    {
+      "initial_nuisance": 1.0,
+      "baseline_mse": 0.9609321419266518,
+      "stronger_mse": 0.682970346038583
+    },
+    {
+      "initial_nuisance": 0.1,
+      "baseline_mse": 0.009769633298197982,
+      "stronger_mse": 0.02068830505459961
+    }
+  ],
+  "adamw": {
+    "learning_rate": 0.001,
+    "baseline_decay": 0.01,
+    "stronger_decay": 0.05,
+    "steps_for_dose": 500,
+    "max_absolute_one_step_error": 4.85722573273506e-17,
+    "zero_decay_bias_difference": 0.0,
+    "baseline_nominal_dose": 0.005000025000166669,
+    "stronger_nominal_dose": 0.025000625020834114,
+    "relative_pure_shrink_factor": 0.9801980851674695,
+    "monitor_derivatives": [
+      {
+        "monitor_offset": -1.0,
+        "analytic": -0.001724764816030608,
+        "finite_difference": -0.001724764816024571
+      },
+      {
+        "monitor_offset": 1.0,
+        "analytic": 0.0017247648160306076,
+        "finite_difference": 0.0017247648160523266
+      }
+    ]
+  },
+  "ridge": {
+    "source": "https://github.com/raymondmyxu/to-grok-grokking/blob/4b01ed1d878a37a36b7872e6cbd2beabb8b23cce/ridge_regression.py",
+    "paper": "https://proceedings.mlr.press/v306/xu26bd.html",
+    "dimensions": 1000,
+    "train_samples": 100,
+    "monitor_samples": 2000,
+    "lr": 1.0,
+    "decay": 2e-06,
+    "threshold_mse": 0.01,
+    "horizon": 3000000,
+    "event": "first single reading at or below MSE threshold",
+    "trials": [
+      {
+        "trial_zero_based": 0,
+        "seeds": {
+          "teacher": 0,
+          "train": 1,
+          "monitor": 2,
+          "initialization": 100
+        },
+        "train_crossing": 235,
+        "independent_monitor_crossing": 1138502,
+        "delay": 1138267,
+        "monitor_mse_at_train_crossing": 0.8899481213348349,
+        "train_mse_previous_and_crossing": [
+          0.010068430227567992,
+          0.00991922707955298
+        ],
+        "monitor_mse_previous_and_crossing": [
+          0.010000018673858383,
+          0.009999981764768705
+        ],
+        "direct_512_update_max_weight_error": 8.837375276016246e-14,
+        "spectral_tail_mse_error_bound": 1.0005293482485543e-13
+      },
+      {
+        "trial_zero_based": 1,
+        "seeds": {
+          "teacher": 1000,
+          "train": 1001,
+          "monitor": 1002,
+          "initialization": 100
+        },
+        "train_crossing": 258,
+        "independent_monitor_crossing": 1154201,
+        "delay": 1153943,
+        "monitor_mse_at_train_crossing": 0.9236021616561657,
+        "train_mse_previous_and_crossing": [
+          0.010093705360085203,
+          0.009954274761005579
+        ],
+        "monitor_mse_previous_and_crossing": [
+          0.010000018414092633,
+          0.009999981998601372
+        ],
+        "direct_512_update_max_weight_error": 7.860379014346108e-14,
+        "spectral_tail_mse_error_bound": 1.0006414586313305e-13
+      },
+      {
+        "trial_zero_based": 2,
+        "seeds": {
+          "teacher": 2000,
+          "train": 2001,
+          "monitor": 2002,
+          "initialization": 100
+        },
+        "train_crossing": 278,
+        "independent_monitor_crossing": 1145766,
+        "delay": 1145488,
+        "monitor_mse_at_train_crossing": 0.8807883319858679,
+        "train_mse_previous_and_crossing": [
+          0.010038466898619466,
+          0.009897093163754343
+        ],
+        "monitor_mse_previous_and_crossing": [
+          0.010000025593873401,
+          0.009999989450716796
+        ],
+        "direct_512_update_max_weight_error": 8.79296635503124e-14,
+        "spectral_tail_mse_error_bound": 1.0006788016983001e-13
+      }
+    ]
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "pathmnist": {
+    "releases": {
+      "28": {
+        "archive_md5": "a8b06965200029087d5bd730944a56c1",
+        "arrays_sha256": {
+          "train_images.npy": "1094f27284356f0cafbee65c8c86a3c668b4f147367f7515463ed87b7be2588c",
+          "train_labels.npy": "db964869cdd9e8c39a42a138ed44cbab7f351f40e0941f52345f4d81e49b238c",
+          "val_images.npy": "6b23af0902d57a6e88dc06b81cab69441eb4fd7d964f45d72a6c0ec9f35775f5",
+          "val_labels.npy": "87752402112a22b04f5da2a2350a4c4fa5787ac977cacfa646132aa67b10b6fd"
+        }
+      },
+      "64": {
+        "archive_md5": "55aa9c1e0525abe5a6b9d8343a507616",
+        "arrays_sha256": {
+          "train_images.npy": "9a723e7a5e37711381af9f19ec6a6e05f49a623508dc26352d7b28179f8c9d23",
+          "train_labels.npy": "db964869cdd9e8c39a42a138ed44cbab7f351f40e0941f52345f4d81e49b238c",
+          "val_images.npy": "86346b900aef890b677ef6e98c04cc25521486cc8d5266ba9241e81284b57d19",
+          "val_labels.npy": "87752402112a22b04f5da2a2350a4c4fa5787ac977cacfa646132aa67b10b6fd"
+        }
+      }
+    },
+    "training_validation_labels_agree_across_resolutions": true,
+    "counts": {
+      "train": [
+        9366,
+        9509,
+        10360,
+        10401,
+        8006,
+        12182,
+        7886,
+        9401,
+        12885
+      ],
+      "val": [
+        1041,
+        1057,
+        1152,
+        1156,
+        890,
+        1354,
+        877,
+        1045,
+        1432
+      ]
+    }
+  },
+  "dermamnist": {
+    "releases": {
+      "28": {
+        "archive_md5": "0744692d530f8e62ec473284d019b0c7",
+        "arrays_sha256": {
+          "train_images.npy": "022000a3276de160ae246235292dc8ba2b8355982fd7952d5a62f734550886e1",
+          "train_labels.npy": "38c27847724319a1d5f22c1f27a1de4604e834324ef44ccd139a64eedc6593e4",
+          "val_images.npy": "d355f184bce5f596c8a9d95b29e7286248b6a259cc6603989128fa4638becfb6",
+          "val_labels.npy": "2362fef7da610119c0e1a299abbdb3269991d15be4512243f328a030a2d1948d"
+        }
+      },
+      "64": {
+        "archive_md5": "b70a2f5635c6199aeaa28c31d7202e1f",
+        "arrays_sha256": {
+          "train_images.npy": "7df4c5fb17d7f721d4b28e9b04f89c87f1b7767cea7a464af311f9bcc43d7c95",
+          "train_labels.npy": "38c27847724319a1d5f22c1f27a1de4604e834324ef44ccd139a64eedc6593e4",
+          "val_images.npy": "6d1f8c1fe050711af4a680468a2f0c952bf1d12c014883c5f2f5d542b30a5cf1",
+          "val_labels.npy": "2362fef7da610119c0e1a299abbdb3269991d15be4512243f328a030a2d1948d"
+        }
+      }
+    },
+    "training_validation_labels_agree_across_resolutions": true,
+    "counts": {
+      "train": [
+        228,
+        359,
+        769,
+        80,
+        779,
+        4693,
+        99
+      ],
+      "val": [
+        33,
+        52,
+        110,
+        12,
+        111,
+        671,
+        14
+      ]
+    }
+  },
+  "octmnist": {
+    "releases": {
+      "28": {
+        "archive_md5": "c68d92d5b585d8d81f7112f81e2d0842",
+        "arrays_sha256": {
+          "train_images.npy": "fb1dd4ff4db855ec03ab73f0f49a0c2bfdadcc1094a31c37dac308e293ca0815",
+          "train_labels.npy": "c94e52af362471ada7ae03b42a8a51d40f9c64a332c75cad8c47f1fd3c3b70d5",
+          "val_images.npy": "a072ca1680bda52289e501038db0f4768a53cb29349c7b8b2fcfa8b2bc0855b1",
+          "val_labels.npy": "67f4152d0f3472d2f4a161bc7d33a6298ea262a7c7f84e8c31e836b9a0db7512"
+        }
+      },
+      "64": {
+        "archive_md5": "e229e9440236b774d9f0dfef9d07bdaf",
+        "arrays_sha256": {
+          "train_images.npy": "16b26c2824e47e08bc6c8c83b9fb133ae27bac36d75f893014d81cd4de7d619b",
+          "train_labels.npy": "c94e52af362471ada7ae03b42a8a51d40f9c64a332c75cad8c47f1fd3c3b70d5",
+          "val_images.npy": "a9aa6cce98ebb1b1378ab25e04ce7427db6c41f9b711de31017f81aad0fa79ba",
+          "val_labels.npy": "67f4152d0f3472d2f4a161bc7d33a6298ea262a7c7f84e8c31e836b9a0db7512"
+        }
+      }
+    },
+    "training_validation_labels_agree_across_resolutions": true,
+    "counts": {
+      "train": [
+        33484,
+        10213,
+        7754,
+        46026
+      ],
+      "val": [
+        3721,
+        1135,
+        862,
+        5114
+      ]
+    },
+    "source_label_reconciliation": {
+      "train": {
+        "patients": 4771,
+        "discrepant_rows": [
+          1329,
+          1355,
+          2437,
+          2555,
+          2862,
+          3214,
+          3340,
+          3609,
+          3717,
+          3811,
+          4111,
+          4245,
+          4417,
+          4921,
+          5195,
+          5787,
+          6236,
+          6416,
+          6457,
+          6969,
+          7257,
+          7724,
+          8309,
+          8399,
+          8658,
+          9212,
+          9347,
+          9890,
+          9991,
+          10082,
+          12774,
+          12840,
+          13278,
+          13607,
+          14235,
+          14563,
+          17280,
+          17594,
+          17756,
+          18800,
+          19324,
+          19458,
+          19581,
+          19720,
+          20000,
+          20305,
+          21185,
+          21918,
+          22026,
+          22458,
+          22636,
+          23000,
+          23620,
+          23639,
+          24465,
+          24858,
+          25301,
+          25387,
+          25502,
+          25511,
+          26123,
+          26388,
+          26508,
+          26799,
+          26941,
+          28017,
+          28349,
+          28710,
+          28969,
+          29003,
+          29074,
+          29530,
+          30729,
+          31104,
+          31328,
+          33874,
+          34507,
+          34526,
+          34624,
+          35083,
+          36131,
+          36539,
+          36686,
+          36890,
+          37319,
+          37622,
+          37674,
+          37813,
+          38358,
+          38466,
+          39245,
+          39396,
+          39408,
+          39414,
+          41621,
+          41921,
+          42327,
+          42893,
+          42895,
+          42948,
+          43183,
+          43308,
+          43464,
+          43693,
+          46748,
+          47014,
+          47194,
+          48044,
+          48288,
+          48436,
+          48708,
+          48725,
+          48823,
+          49275,
+          49530,
+          49648,
+          49927,
+          50249,
+          51433,
+          51505,
+          51903,
+          52223,
+          53760,
+          53978,
+          54257,
+          55047,
+          55400,
+          55874,
+          56468,
+          57986,
+          58068,
+          58828,
+          58927,
+          59298,
+          59575,
+          60807,
+          60935,
+          61365,
+          62334,
+          63444,
+          64403,
+          64421,
+          64528,
+          64661,
+          65026,
+          65049,
+          65088,
+          65129,
+          65218,
+          66550,
+          66715,
+          66945,
+          68189,
+          68481,
+          69143,
+          69320,
+          69717,
+          71042,
+          71061,
+          71111,
+          71516,
+          73394,
+          73444,
+          73553,
+          74124,
+          74265,
+          74795,
+          75525,
+          77115,
+          77140,
+          77283,
+          77918,
+          78163,
+          79145,
+          79238,
+          79945,
+          80186,
+          80381,
+          80462,
+          81230,
+          81244,
+          81503,
+          82690,
+          83320,
+          83325,
+          83375,
+          83719,
+          83738,
+          84632,
+          84734,
+          84808,
+          84822,
+          85041,
+          85407,
+          85696,
+          85942,
+          86149,
+          86163,
+          87772,
+          88194,
+          88475,
+          88535,
+          88668,
+          88716,
+          88768,
+          89346,
+          89675,
+          90072,
+          90121,
+          90494,
+          90691,
+          91269,
+          91421,
+          91448,
+          91884,
+          92270,
+          92822,
+          92829,
+          92856,
+          92929,
+          93636,
+          95150,
+          95470,
+          95858,
+          96472,
+          96546,
+          96573,
+          96574,
+          96798,
+          97342
+        ],
+        "patients_with_discrepancies": 43,
+        "within_patient_histograms_exact": true
+      },
+      "val": {
+        "patients": 3319,
+        "discrepant_rows": [
+          2155,
+          3969,
+          6910,
+          9658
+        ],
+        "patients_with_discrepancies": 1,
+        "within_patient_histograms_exact": true
+      }
+    },
+    "adapter_sha256": "e03a74d80b03b8be03adaec9efdcfedb265fad5c1bd0ff1521b025a78533f163",
+    "registration_sha256": "a2b01ed39e3262e61bf2f0ef166c7f9367ef5783061743d3503ca1e37cbbe0c0",
+    "source_index_sha256": "2f13734ad8e79d8a43ac513a0e97462429c0bd81ed60de4c3ceb17dc62bb17d0",
+    "source_index_url": "https://drive.google.com/open?id=1gmjU9jXO-TAqnf5LSJlcinSTmTbP1jQS",
+    "train_patients": 4771,
+    "validation_patients": 3319,
+    "shared_official_train_validation_patients": 3305
+  },
+  "pneumoniamnist": {
+    "releases": {
+      "28": {
+        "archive_md5": "28209eda62fecd6e6a2d98b1501bb15f",
+        "arrays_sha256": {
+          "train_images.npy": "7c0158303b30ba06b7a08f95da35c21a2554d549e7a6d9aed47823d3c7698e6a",
+          "train_labels.npy": "4a81f9e1630762f5b662e2883c432753d217c375466dece3980a9bc245f8183e",
+          "val_images.npy": "bb8dfcb89ca8fbfd238b883a8525d08036e35053b66ddd2a97971004a573a2a3",
+          "val_labels.npy": "4f4adcde6cbcef776278bcf7300e3cf5889293edfb4042ec2a8555d26205ec6d"
+        }
+      },
+      "64": {
+        "archive_md5": "8f4eceb4ccffa70c672198ea285246c6",
+        "arrays_sha256": {
+          "train_images.npy": "95fff8b95deb1fb3715e54607ca424602d71335073d679c77673ba71a51347cd",
+          "train_labels.npy": "4a81f9e1630762f5b662e2883c432753d217c375466dece3980a9bc245f8183e",
+          "val_images.npy": "a732c30a0da5b7ec96a64f3883ec2b80ac5ff166950f0e8007a7f7adc8ba33a0",
+          "val_labels.npy": "4f4adcde6cbcef776278bcf7300e3cf5889293edfb4042ec2a8555d26205ec6d"
+        }
+      }
+    },
+    "training_validation_labels_agree_across_resolutions": true,
+    "counts": {
+      "train": [
+        1214,
+        3494
+      ],
+      "val": [
+        135,
+        389
+      ]
+    },
+    "source_index_sha256": "e9c154017bcb8a84645d1e01eb077a6ebb2c6b1f44c16fe2bc43b9ef41c4a64b",
+    "source_index_url": "https://drive.google.com/open?id=1rEWcZGhxmnF_v49JHKXGXjAnaLeUzbwe",
+    "train_patients": 2502,
+    "validation_patients": 465,
+    "shared_official_train_validation_patients": 317
+  },
+  "cifar10": {
+    "official_train_file_md5": [
+      "c99cafc152244af753f735de768cd75f",
+      "d4bba439e000b95fd0a9bffe97cbabec",
+      "54ebc095f3ab1f0389bbae665268c751",
+      "634d18415352ddfa80567beed471001a",
+      "482c414d41f54cd18b22e5b47cb7c3cb"
+    ],
+    "training_counts": [
+      4500,
+      4500,
+      4500,
+      4500,
+      4500,
+      4500,
+      4500,
+      4500,
+      4500,
+      4500
+    ],
+    "validation_counts": [
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      500
+    ],
+    "split_seed": 2027,
+    "training_images": 45000,
+    "validation_images": 5000
+  }
+}

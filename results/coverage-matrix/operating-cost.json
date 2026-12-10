@@ -1,0 +1,54 @@
+{
+  "by_queue": {
+    "full": {
+      "queue_seconds": 418.4331753749866,
+      "rounds": 1,
+      "failed_attempts": 0
+    },
+    "development": {
+      "queue_seconds": 2901.2112259864807,
+      "rounds": 2,
+      "failed_attempts": 12,
+      "min_available_gib_at_dispatch": 169.5162811279297
+    },
+    "selection": {
+      "queue_seconds": 2698.029126882553,
+      "rounds": 1,
+      "failed_attempts": 0,
+      "min_available_gib_at_dispatch": 168.5419158935547
+    },
+    "transfer": {
+      "queue_seconds": 5789.391270160675,
+      "rounds": 1,
+      "failed_attempts": 0,
+      "min_available_gib_at_dispatch": 158.84115600585938
+    },
+    "ablation": {
+      "queue_seconds": 2864.8782370090485,
+      "rounds": 1,
+      "failed_attempts": 0,
+      "min_available_gib_at_dispatch": 167.6151885986328
+    },
+    "timing": {
+      "queue_seconds": 1042.22229886055,
+      "rounds": 1,
+      "failed_attempts": 0,
+      "min_available_gib_at_dispatch": 186.8678741455078
+    }
+  },
+  "queue_union_wall_seconds": 15714.165334224701,
+  "first_to_last_seconds": 16059.778279304504,
+  "expanded_whole_policy_active_components_seconds": {
+    "train": 99044.12609946134,
+    "probe": 2178.388921584701,
+    "control": 3111.0810530125163,
+    "score": 3102.1594286429463,
+    "controller": 0.8809801870957017,
+    "checkpoint": 2762.4496253801044
+  },
+  "expanded_whole_policy_final_attempt_setup_seconds": 406.8818415523274,
+  "raw_failed_attempts": 12,
+  "raw_failed_attempt_seconds": 0.16005891689565033,
+  "unrecovered_whole_policy_runs": 0,
+  "scope": "queue union excludes periods between queues, input preparation, benchmarks, replays, analyses and manuscript work"
+}

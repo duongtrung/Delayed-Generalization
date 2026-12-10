@@ -1,0 +1,160 @@
+{
+  "completed": "2026-12-09T12:10:55.306382+00:00",
+  "totals": {
+    "logical": 690,
+    "new_physical": 667,
+    "steps": 2606000,
+    "presentations": 324352000,
+    "active_seconds": 114093.88966808154
+  },
+  "selection": {
+    "selected_family": "conventional",
+    "selected": "grokfast",
+    "transfer_controller_gain": 5,
+    "transfer_role": "exploratory reference",
+    "qualified_settings": [],
+    "references": {
+      "P2": "fixed",
+      "D4": "cosine",
+      "D1": "grokfast"
+    },
+    "conventional_order": [
+      "grokfast",
+      "active-schedule",
+      "default"
+    ],
+    "reasons": {
+      "daar2": [
+        "two qualifying delays including standard",
+        "20% equally weighted step improvement and positive in both settings",
+        "positive parallel time advantage",
+        "earlier than matched timing in each setting",
+        "positive advantage over simple control",
+        "no equally effective conventional alternative"
+      ],
+      "daar5": [
+        "two qualifying delays including standard",
+        "20% equally weighted step improvement and positive in both settings",
+        "positive parallel time advantage",
+        "earlier than matched timing in each setting",
+        "positive advantage over simple control",
+        "no equally effective conventional alternative"
+      ]
+    },
+    "effects": {
+      "active-schedule": {
+        "guard": true,
+        "ordinary_ok": true,
+        "steps": -0.4042222222222223,
+        "time": -0.27616481756762856,
+        "each_step": [
+          -0.9444444444444446,
+          0.136
+        ]
+      },
+      "cosine": {
+        "guard": false,
+        "ordinary_ok": true,
+        "steps": -0.4722222222222223,
+        "time": -0.4949239042156902,
+        "each_step": [
+          -0.9444444444444446,
+          0.0
+        ]
+      },
+      "daar2": {
+        "guard": true,
+        "ordinary_ok": true,
+        "steps": -0.48422222222222233,
+        "time": -0.49729229095404337,
+        "each_step": [
+          -0.9444444444444446,
+          -0.02400000000000002
+        ]
+      },
+      "daar5": {
+        "guard": true,
+        "ordinary_ok": true,
+        "steps": -0.48422222222222233,
+        "time": -0.4416384613190901,
+        "each_step": [
+          -0.9444444444444446,
+          -0.02400000000000002
+        ]
+      },
+      "default": {
+        "guard": true,
+        "ordinary_ok": true,
+        "steps": -0.4082222222222223,
+        "time": -0.25736979146346267,
+        "each_step": [
+          -0.9444444444444446,
+          0.128
+        ]
+      },
+      "fixed": {
+        "guard": false,
+        "ordinary_ok": true,
+        "steps": 0.376,
+        "time": 0.47008390337832623,
+        "each_step": [
+          0.0,
+          0.752
+        ]
+      },
+      "grokfast": {
+        "guard": true,
+        "ordinary_ok": true,
+        "steps": 0.09266666666666667,
+        "time": 0.16304948982107764,
+        "each_step": [
+          -0.16666666666666674,
+          0.3520000000000001
+        ]
+      },
+      "matched2": {
+        "guard": true,
+        "ordinary_ok": true,
+        "steps": -0.48422222222222233,
+        "time": -0.47167599282601946,
+        "each_step": [
+          -0.9444444444444446,
+          -0.02400000000000002
+        ]
+      },
+      "matched5": {
+        "guard": true,
+        "ordinary_ok": true,
+        "steps": -0.4562222222222223,
+        "time": -0.27635498170753126,
+        "each_step": [
+          -0.9444444444444446,
+          0.03200000000000003
+        ]
+      },
+      "norm-adaptive": {
+        "guard": true,
+        "ordinary_ok": false,
+        "steps": -0.35222222222222227,
+        "time": -0.49184275046199827,
+        "each_step": [
+          -0.9444444444444446,
+          0.2400000000000001
+        ]
+      },
+      "reactive": {
+        "guard": true,
+        "ordinary_ok": true,
+        "steps": -0.3762222222222223,
+        "time": -0.23447193622706042,
+        "each_step": [
+          -0.9444444444444446,
+          0.19200000000000006
+        ]
+      }
+    }
+  },
+  "delayed_settings": [],
+  "seed_bootstrap": 20000,
+  "methodological_scope": "validation only; fresh-seed uncertainty on fixed validation images"
+}

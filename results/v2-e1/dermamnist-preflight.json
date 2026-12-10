@@ -1,0 +1,126 @@
+{
+  "created": "2026-12-08T19:11:12.057308+00:00",
+  "dataset": "dermamnist",
+  "parity": {
+    "1": {
+      "relative_gradient_error": {
+        "0.weight": 0.00011360534699633718,
+        "0.bias": 0.00020659976871684194,
+        "3.weight": 7.076203019096283e-07,
+        "3.bias": 1.5406281761443097e-07,
+        "6.weight": 4.785600253853772e-07,
+        "6.bias": 1.1755018647363613e-07,
+        "11.weight": 1.6030475080697215e-07,
+        "11.bias": 9.274928203240052e-08
+      },
+      "max_logit_error": 1.1175870895385742e-07,
+      "argmax_agreement": 24,
+      "examples": 24
+    },
+    "4": {
+      "relative_gradient_error": {
+        "0.weight": 7.406398071907461e-05,
+        "0.bias": 8.278221503132954e-05,
+        "3.weight": 6.19276543147862e-05,
+        "3.bias": 6.3910469179973e-05,
+        "6.weight": 1.666419302637223e-05,
+        "6.bias": 9.581291493532262e-08,
+        "11.weight": 1.3002254206639918e-07,
+        "11.bias": 7.009350611042464e-08
+      },
+      "max_logit_error": 2.09808349609375e-05,
+      "argmax_agreement": 24,
+      "examples": 24
+    }
+  },
+  "measurements": [
+    {
+      "dataset": "dermamnist",
+      "size": 28,
+      "batch": 64,
+      "steps": 100,
+      "setup_seconds": 0.21650249999947846,
+      "training_seconds": 2.881495332927443,
+      "samples_per_training_second": 2221.069014711173,
+      "monitor_seconds": {
+        "probe": 0.034681334043852985,
+        "control": 0.023831833037547767,
+        "score": 0.030658167088404298
+      },
+      "observed_seconds": 2.970666667097248,
+      "checkpoint_bytes": 1157581,
+      "checkpoint_seconds": 0.055353667004965246,
+      "system_available_bytes": 169695068160,
+      "process_rss_bytes": 1009942528,
+      "mps_driver_bytes": 1122648064,
+      "mps_tensor_bytes": 30456832,
+      "parameters": 94151
+    },
+    {
+      "dataset": "dermamnist",
+      "size": 28,
+      "batch": 128,
+      "steps": 100,
+      "setup_seconds": 0.09000658302102238,
+      "training_seconds": 3.156812874949537,
+      "samples_per_training_second": 4054.7224390690603,
+      "monitor_seconds": {
+        "probe": 0.0431120831053704,
+        "control": 0.02251916704699397,
+        "score": 0.0289028330007568
+      },
+      "observed_seconds": 3.2513469581026584,
+      "checkpoint_bytes": 1157581,
+      "checkpoint_seconds": 0.06479158403817564,
+      "system_available_bytes": 170316005376,
+      "process_rss_bytes": 1042628608,
+      "mps_driver_bytes": 1122877440,
+      "mps_tensor_bytes": 26712576,
+      "parameters": 94151
+    },
+    {
+      "dataset": "dermamnist",
+      "size": 64,
+      "batch": 64,
+      "steps": 100,
+      "setup_seconds": 0.158011042047292,
+      "training_seconds": 3.6816805410198867,
+      "samples_per_training_second": 1738.3365907752261,
+      "monitor_seconds": {
+        "probe": 0.0656850419472903,
+        "control": 0.028811417054384947,
+        "score": 0.0418141670525074
+      },
+      "observed_seconds": 3.8179911670740694,
+      "checkpoint_bytes": 1157581,
+      "checkpoint_seconds": 0.05032000003848225,
+      "system_available_bytes": 171164106752,
+      "process_rss_bytes": 1135116288,
+      "mps_driver_bytes": 1123368960,
+      "mps_tensor_bytes": 100001280,
+      "parameters": 94151
+    },
+    {
+      "dataset": "dermamnist",
+      "size": 64,
+      "batch": 128,
+      "steps": 100,
+      "setup_seconds": 0.16101570893079042,
+      "training_seconds": 4.671187792089768,
+      "samples_per_training_second": 2740.2024002707913,
+      "monitor_seconds": {
+        "probe": 0.05115187505725771,
+        "control": 0.04166404204443097,
+        "score": 0.05006545898504555
+      },
+      "observed_seconds": 4.814069168176502,
+      "checkpoint_bytes": 1157581,
+      "checkpoint_seconds": 0.06247374997474253,
+      "system_available_bytes": 171477139456,
+      "process_rss_bytes": 1169915904,
+      "mps_driver_bytes": 1140310016,
+      "mps_tensor_bytes": 99998208,
+      "parameters": 94151
+    }
+  ]
+}

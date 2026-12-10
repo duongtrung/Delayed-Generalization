@@ -1,0 +1,126 @@
+{
+  "created": "2026-12-08T19:13:45.193573+00:00",
+  "dataset": "dermamnist",
+  "parity": {
+    "1": {
+      "relative_gradient_error": {
+        "0.weight": 0.00011360534699633718,
+        "0.bias": 0.00020659976871684194,
+        "3.weight": 7.076203019096283e-07,
+        "3.bias": 1.5406281761443097e-07,
+        "6.weight": 4.785600253853772e-07,
+        "6.bias": 1.1755018647363613e-07,
+        "11.weight": 1.6030475080697215e-07,
+        "11.bias": 9.274928203240052e-08
+      },
+      "max_logit_error": 1.1175870895385742e-07,
+      "argmax_agreement": 24,
+      "examples": 24
+    },
+    "4": {
+      "relative_gradient_error": {
+        "0.weight": 7.406398071907461e-05,
+        "0.bias": 8.278221503132954e-05,
+        "3.weight": 6.19276543147862e-05,
+        "3.bias": 6.3910469179973e-05,
+        "6.weight": 1.666419302637223e-05,
+        "6.bias": 9.581291493532262e-08,
+        "11.weight": 1.3002254206639918e-07,
+        "11.bias": 7.009350611042464e-08
+      },
+      "max_logit_error": 2.09808349609375e-05,
+      "argmax_agreement": 24,
+      "examples": 24
+    }
+  },
+  "measurements": [
+    {
+      "dataset": "dermamnist",
+      "size": 28,
+      "batch": 64,
+      "steps": 100,
+      "setup_seconds": 0.11999004089739174,
+      "training_seconds": 2.247410584008321,
+      "samples_per_training_second": 2847.721749439044,
+      "monitor_seconds": {
+        "probe": 0.02564741694368422,
+        "control": 0.02178016596008092,
+        "score": 0.02543662500102073
+      },
+      "observed_seconds": 2.320274791913107,
+      "checkpoint_bytes": 1157581,
+      "checkpoint_seconds": 0.06957345898263156,
+      "system_available_bytes": 165136252928,
+      "process_rss_bytes": 929251328,
+      "mps_driver_bytes": 1131036672,
+      "mps_tensor_bytes": 30456832,
+      "parameters": 94151
+    },
+    {
+      "dataset": "dermamnist",
+      "size": 28,
+      "batch": 128,
+      "steps": 100,
+      "setup_seconds": 0.09623345790896565,
+      "training_seconds": 2.5511181670008227,
+      "samples_per_training_second": 5017.407725588852,
+      "monitor_seconds": {
+        "probe": 0.03355645795818418,
+        "control": 0.02728095802012831,
+        "score": 0.023373082978650928
+      },
+      "observed_seconds": 2.635328665957786,
+      "checkpoint_bytes": 1157581,
+      "checkpoint_seconds": 0.06620033306535333,
+      "system_available_bytes": 165173641216,
+      "process_rss_bytes": 957595648,
+      "mps_driver_bytes": 1122877440,
+      "mps_tensor_bytes": 26712576,
+      "parameters": 94151
+    },
+    {
+      "dataset": "dermamnist",
+      "size": 64,
+      "batch": 64,
+      "steps": 100,
+      "setup_seconds": 0.17574758303817362,
+      "training_seconds": 3.0991508750012144,
+      "samples_per_training_second": 2065.08177824595,
+      "monitor_seconds": {
+        "probe": 0.03855108399875462,
+        "control": 0.030325958970934153,
+        "score": 0.03154987492598593
+      },
+      "observed_seconds": 3.199577792896889,
+      "checkpoint_bytes": 1157581,
+      "checkpoint_seconds": 0.07139095908496529,
+      "system_available_bytes": 165332647936,
+      "process_rss_bytes": 1038794752,
+      "mps_driver_bytes": 1123368960,
+      "mps_tensor_bytes": 100001280,
+      "parameters": 94151
+    },
+    {
+      "dataset": "dermamnist",
+      "size": 64,
+      "batch": 128,
+      "steps": 100,
+      "setup_seconds": 0.1639572080457583,
+      "training_seconds": 3.9462679169373587,
+      "samples_per_training_second": 3243.570956006934,
+      "monitor_seconds": {
+        "probe": 0.05144058307632804,
+        "control": 0.03565762494690716,
+        "score": 0.03693316597491503
+      },
+      "observed_seconds": 4.070299290935509,
+      "checkpoint_bytes": 1157581,
+      "checkpoint_seconds": 0.05045683297794312,
+      "system_available_bytes": 165345542144,
+      "process_rss_bytes": 1061601280,
+      "mps_driver_bytes": 1140310016,
+      "mps_tensor_bytes": 99998208,
+      "parameters": 94151
+    }
+  ]
+}

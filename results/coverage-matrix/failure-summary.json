@@ -1,0 +1,198 @@
+{
+  "failed_attempts": [
+    {
+      "stage": "calibration",
+      "id": "cb726239d5625fde168d",
+      "status": "failed",
+      "ended": "2026-12-09T08:35:01.538112+00:00",
+      "attempted_step": 0,
+      "seconds": 0.011820167070254683,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "cb726239d5625fde168d",
+      "status": "failed",
+      "ended": "2026-12-09T08:36:44.516678+00:00",
+      "attempted_step": 0,
+      "seconds": 0.008985041989944875,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "f5d81d704f1c824ea7b7",
+      "status": "failed",
+      "ended": "2026-12-09T08:33:57.975249+00:00",
+      "attempted_step": 0,
+      "seconds": 0.021481583011336625,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "f5d81d704f1c824ea7b7",
+      "status": "failed",
+      "ended": "2026-12-09T08:36:44.491265+00:00",
+      "attempted_step": 0,
+      "seconds": 0.010222750017419457,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "c419cd4ba890a8fb709c",
+      "status": "failed",
+      "ended": "2026-12-09T08:34:03.330905+00:00",
+      "attempted_step": 0,
+      "seconds": 0.0299050830071792,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "c419cd4ba890a8fb709c",
+      "status": "failed",
+      "ended": "2026-12-09T08:36:44.504737+00:00",
+      "attempted_step": 0,
+      "seconds": 0.009776166989468038,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "898346f2a0a2112ae8fa",
+      "status": "failed",
+      "ended": "2026-12-09T08:36:44.476672+00:00",
+      "attempted_step": 0,
+      "seconds": 0.019292499986477196,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "898346f2a0a2112ae8fa",
+      "status": "failed",
+      "ended": "2026-12-09T08:36:44.552434+00:00",
+      "attempted_step": 0,
+      "seconds": 0.008379334001801908,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "776a5b12f8b8f6d92e99",
+      "status": "failed",
+      "ended": "2026-12-09T08:35:01.552010+00:00",
+      "attempted_step": 0,
+      "seconds": 0.010424415930174291,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "776a5b12f8b8f6d92e99",
+      "status": "failed",
+      "ended": "2026-12-09T08:36:44.529049+00:00",
+      "attempted_step": 0,
+      "seconds": 0.009296374977566302,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "face3ebb5e62e0584c27",
+      "status": "failed",
+      "ended": "2026-12-09T08:36:37.719999+00:00",
+      "attempted_step": 0,
+      "seconds": 0.011707457946613431,
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "calibration",
+      "id": "face3ebb5e62e0584c27",
+      "status": "failed",
+      "ended": "2026-12-09T08:36:44.540842+00:00",
+      "attempted_step": 0,
+      "seconds": 0.00876804196741432,
+      "error": "ValueError: Source-index/label mismatch"
+    }
+  ],
+  "queue_reports": [
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:33:57.979004+00:00",
+      "event": "failure",
+      "id": "f5d81d704f1c824ea7b7",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:34:03.332998+00:00",
+      "event": "failure",
+      "id": "c419cd4ba890a8fb709c",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:35:01.540204+00:00",
+      "event": "failure",
+      "id": "cb726239d5625fde168d",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:35:01.554351+00:00",
+      "event": "failure",
+      "id": "776a5b12f8b8f6d92e99",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:36:37.722277+00:00",
+      "event": "failure",
+      "id": "face3ebb5e62e0584c27",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:36:44.479236+00:00",
+      "event": "failure",
+      "id": "898346f2a0a2112ae8fa",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:36:44.493500+00:00",
+      "event": "failure",
+      "id": "f5d81d704f1c824ea7b7",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:36:44.506482+00:00",
+      "event": "failure",
+      "id": "c419cd4ba890a8fb709c",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:36:44.518617+00:00",
+      "event": "failure",
+      "id": "cb726239d5625fde168d",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:36:44.530878+00:00",
+      "event": "failure",
+      "id": "776a5b12f8b8f6d92e99",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:36:44.542841+00:00",
+      "event": "failure",
+      "id": "face3ebb5e62e0584c27",
+      "error": "ValueError: Source-index/label mismatch"
+    },
+    {
+      "stage": "development",
+      "time": "2026-12-09T08:36:44.554515+00:00",
+      "event": "failure",
+      "id": "898346f2a0a2112ae8fa",
+      "error": "ValueError: Source-index/label mismatch"
+    }
+  ]
+}

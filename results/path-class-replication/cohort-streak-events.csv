@@ -1,0 +1,65 @@
+run_id,seed,scale,class_name,status,threshold,persistence,analysis,train_onset,train_confirm,score_onset,score_confirm,lag,order
+pathmnist-S2-seed211-2d6474f1d4,211,1,MUC,complete,3/4,3,registered primary,300,500,600,800,300,train_first
+pathmnist-S2-seed211-2d6474f1d4,211,1,MUC,complete,3/4,5,exploratory,300,700,1500,1900,1200,train_first
+pathmnist-S2-seed211-2d6474f1d4,211,1,NORM,complete,3/4,3,registered primary,400,600,400,600,0,tie
+pathmnist-S2-seed211-2d6474f1d4,211,1,NORM,complete,3/4,5,exploratory,400,800,800,1200,400,train_first
+pathmnist-S4-seed211-39006f6155,211,4,MUC,complete,3/4,3,registered primary,300,500,1000,1200,700,train_first
+pathmnist-S4-seed211-39006f6155,211,4,MUC,complete,3/4,5,exploratory,300,700,1000,1400,700,train_first
+pathmnist-S4-seed211-39006f6155,211,4,NORM,complete,3/4,3,registered primary,300,500,900,1100,600,train_first
+pathmnist-S4-seed211-39006f6155,211,4,NORM,complete,3/4,5,exploratory,300,700,1800,2200,1500,train_first
+pathmnist-S4-seed212-a32c258f35,212,4,MUC,complete,3/4,3,registered primary,200,400,1900,2100,1700,train_first
+pathmnist-S4-seed212-a32c258f35,212,4,MUC,complete,3/4,5,exploratory,200,600,1900,2300,1700,train_first
+pathmnist-S4-seed212-a32c258f35,212,4,NORM,complete,3/4,3,registered primary,600,800,2600,2800,2000,train_first
+pathmnist-S4-seed212-a32c258f35,212,4,NORM,complete,3/4,5,exploratory,600,1000,4300,4700,3700,train_first
+pathmnist-S2-seed212-225e6e20e5,212,1,MUC,complete,3/4,3,registered primary,600,800,600,800,0,tie
+pathmnist-S2-seed212-225e6e20e5,212,1,MUC,complete,3/4,5,exploratory,600,1000,1100,1500,500,train_first
+pathmnist-S2-seed212-225e6e20e5,212,1,NORM,complete,3/4,3,registered primary,1200,1400,2900,3100,1700,train_first
+pathmnist-S2-seed212-225e6e20e5,212,1,NORM,complete,3/4,5,exploratory,1200,1600,2900,3300,1700,train_first
+pathmnist-S2-seed213-93d99c8377,213,1,MUC,complete,3/4,3,registered primary,300,500,700,900,400,train_first
+pathmnist-S2-seed213-93d99c8377,213,1,MUC,complete,3/4,5,exploratory,300,700,1200,1600,900,train_first
+pathmnist-S2-seed213-93d99c8377,213,1,NORM,complete,3/4,3,registered primary,500,700,1900,2100,1400,train_first
+pathmnist-S2-seed213-93d99c8377,213,1,NORM,complete,3/4,5,exploratory,500,900,3300,3700,2800,train_first
+pathmnist-S4-seed213-65b88f2ef1,213,4,MUC,complete,3/4,3,registered primary,200,400,1500,1700,1300,train_first
+pathmnist-S4-seed213-65b88f2ef1,213,4,MUC,complete,3/4,5,exploratory,200,600,1500,1900,1300,train_first
+pathmnist-S4-seed213-65b88f2ef1,213,4,NORM,complete,3/4,3,registered primary,500,700,1100,1300,600,train_first
+pathmnist-S4-seed213-65b88f2ef1,213,4,NORM,complete,3/4,5,exploratory,500,900,1100,1500,600,train_first
+pathmnist-S4-seed214-84ba10dfde,214,4,MUC,complete,3/4,3,registered primary,400,600,400,600,0,tie
+pathmnist-S4-seed214-84ba10dfde,214,4,MUC,complete,3/4,5,exploratory,400,800,1000,1400,600,train_first
+pathmnist-S4-seed214-84ba10dfde,214,4,NORM,complete,3/4,3,registered primary,300,500,2800,3000,2500,train_first
+pathmnist-S4-seed214-84ba10dfde,214,4,NORM,complete,3/4,5,exploratory,300,700,2800,3200,2500,train_first
+pathmnist-S2-seed214-759306c995,214,1,MUC,complete,3/4,3,registered primary,500,700,500,700,0,tie
+pathmnist-S2-seed214-759306c995,214,1,MUC,complete,3/4,5,exploratory,500,900,1000,1400,500,train_first
+pathmnist-S2-seed214-759306c995,214,1,NORM,complete,3/4,3,registered primary,600,800,1500,1700,900,train_first
+pathmnist-S2-seed214-759306c995,214,1,NORM,complete,3/4,5,exploratory,600,1000,3000,3400,2400,train_first
+pathmnist-S2-seed215-6f207f0bc5,215,1,MUC,complete,3/4,3,registered primary,400,600,700,900,300,train_first
+pathmnist-S2-seed215-6f207f0bc5,215,1,MUC,complete,3/4,5,exploratory,400,800,700,1100,300,train_first
+pathmnist-S2-seed215-6f207f0bc5,215,1,NORM,complete,3/4,3,registered primary,900,1100,1500,1700,600,train_first
+pathmnist-S2-seed215-6f207f0bc5,215,1,NORM,complete,3/4,5,exploratory,900,1300,2000,2400,1100,train_first
+pathmnist-S4-seed215-fdfd5b344f,215,4,MUC,complete,3/4,3,registered primary,500,700,600,800,100,train_first
+pathmnist-S4-seed215-fdfd5b344f,215,4,MUC,complete,3/4,5,exploratory,500,900,600,1000,100,train_first
+pathmnist-S4-seed215-fdfd5b344f,215,4,NORM,complete,3/4,3,registered primary,400,600,2200,2400,1800,train_first
+pathmnist-S4-seed215-fdfd5b344f,215,4,NORM,complete,3/4,5,exploratory,400,800,2200,2600,1800,train_first
+pathmnist-S4-seed216-bf4c339281,216,4,MUC,complete,3/4,3,registered primary,500,700,1100,1300,600,train_first
+pathmnist-S4-seed216-bf4c339281,216,4,MUC,complete,3/4,5,exploratory,500,900,1500,1900,1000,train_first
+pathmnist-S4-seed216-bf4c339281,216,4,NORM,complete,3/4,3,registered primary,200,400,900,1100,700,train_first
+pathmnist-S4-seed216-bf4c339281,216,4,NORM,complete,3/4,5,exploratory,200,600,1300,1700,1100,train_first
+pathmnist-S2-seed216-79b42bbad7,216,1,MUC,complete,3/4,3,registered primary,300,500,1200,1400,900,train_first
+pathmnist-S2-seed216-79b42bbad7,216,1,MUC,complete,3/4,5,exploratory,300,700,1200,1600,900,train_first
+pathmnist-S2-seed216-79b42bbad7,216,1,NORM,complete,3/4,3,registered primary,400,600,400,600,0,tie
+pathmnist-S2-seed216-79b42bbad7,216,1,NORM,complete,3/4,5,exploratory,400,800,400,800,0,tie
+pathmnist-S2-seed217-01070bd9f1,217,1,MUC,complete,3/4,3,registered primary,400,600,600,800,200,train_first
+pathmnist-S2-seed217-01070bd9f1,217,1,MUC,complete,3/4,5,exploratory,400,800,600,1000,200,train_first
+pathmnist-S2-seed217-01070bd9f1,217,1,NORM,complete,3/4,3,registered primary,500,700,1400,1600,900,train_first
+pathmnist-S2-seed217-01070bd9f1,217,1,NORM,complete,3/4,5,exploratory,500,900,2400,2800,1900,train_first
+pathmnist-S4-seed217-083b605dfc,217,4,MUC,complete,3/4,3,registered primary,400,600,1000,1200,600,train_first
+pathmnist-S4-seed217-083b605dfc,217,4,MUC,complete,3/4,5,exploratory,400,800,1000,1400,600,train_first
+pathmnist-S4-seed217-083b605dfc,217,4,NORM,complete,3/4,3,registered primary,300,500,2100,2300,1800,train_first
+pathmnist-S4-seed217-083b605dfc,217,4,NORM,complete,3/4,5,exploratory,300,700,2100,2500,1800,train_first
+pathmnist-S4-seed218-f3f29ea6b9,218,4,MUC,complete,3/4,3,registered primary,300,500,1600,1800,1300,train_first
+pathmnist-S4-seed218-f3f29ea6b9,218,4,MUC,complete,3/4,5,exploratory,300,700,2000,2400,1700,train_first
+pathmnist-S4-seed218-f3f29ea6b9,218,4,NORM,complete,3/4,3,registered primary,500,700,1200,1400,700,train_first
+pathmnist-S4-seed218-f3f29ea6b9,218,4,NORM,complete,3/4,5,exploratory,1000,1400,2100,2500,1100,train_first
+pathmnist-S2-seed218-fcc9d0e0c0,218,1,MUC,complete,3/4,3,registered primary,300,500,1000,1200,700,train_first
+pathmnist-S2-seed218-fcc9d0e0c0,218,1,MUC,complete,3/4,5,exploratory,300,700,1500,1900,1200,train_first
+pathmnist-S2-seed218-fcc9d0e0c0,218,1,NORM,complete,3/4,3,registered primary,900,1100,2500,2700,1600,train_first
+pathmnist-S2-seed218-fcc9d0e0c0,218,1,NORM,complete,3/4,5,exploratory,900,1300,2500,2900,1600,train_first

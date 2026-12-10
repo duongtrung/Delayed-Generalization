@@ -1,0 +1,10 @@
+{
+  "stage": "transfer",
+  "manifest_sha256": "509d380e7559e1da5df78d2e6cee9e87ef8c07db1a29c271fdb4bff991bb7885",
+  "physical": 250,
+  "logical": 255,
+  "observations": 11400,
+  "paired_seed_settings": 45,
+  "steps": 1115000,
+  "summed_active_seconds": 45471.67686645966
+}

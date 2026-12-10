@@ -1,0 +1,70 @@
+{
+  "group": "full",
+  "gate": "STOP",
+  "release_full": false,
+  "settings": [
+    {
+      "dataset": "dermamnist",
+      "scenario": "S1",
+      "scale": 1,
+      "planned": 3,
+      "complete": 3,
+      "fit": 0,
+      "hit": 3,
+      "positive_signed": 0,
+      "recoverable": 0,
+      "median_restricted_steps": 3700,
+      "restricted_mean_steps": 3300.0,
+      "common_wall_horizon": 152.35536908300128,
+      "restricted_mean_seconds": 127.62992656902254
+    },
+    {
+      "dataset": "dermamnist",
+      "scenario": "S3",
+      "scale": 4,
+      "planned": 3,
+      "complete": 3,
+      "fit": 0,
+      "hit": 3,
+      "positive_signed": 0,
+      "recoverable": 0,
+      "median_restricted_steps": 2800,
+      "restricted_mean_steps": 2733.3333333333335,
+      "common_wall_horizon": 152.35536908300128,
+      "restricted_mean_seconds": 112.34105174965225
+    },
+    {
+      "dataset": "pathmnist",
+      "scenario": "S1",
+      "scale": 1,
+      "planned": 3,
+      "complete": 3,
+      "fit": 0,
+      "hit": 3,
+      "positive_signed": 0,
+      "recoverable": 0,
+      "median_restricted_steps": 1600,
+      "restricted_mean_steps": 1566.6666666666667,
+      "common_wall_horizon": 153.12322454201058,
+      "restricted_mean_seconds": 77.95621452767712
+    },
+    {
+      "dataset": "pathmnist",
+      "scenario": "S3",
+      "scale": 4,
+      "planned": 3,
+      "complete": 3,
+      "fit": 0,
+      "hit": 3,
+      "positive_signed": 0,
+      "recoverable": 0,
+      "median_restricted_steps": 1600,
+      "restricted_mean_steps": 1666.6666666666667,
+      "common_wall_horizon": 153.12322454201058,
+      "restricted_mean_seconds": 80.99003056968407
+    }
+  ],
+  "training_seconds": 2670.873730455991,
+  "steps": 60000,
+  "presentations": 7680000
+}

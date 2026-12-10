@@ -1,0 +1,164 @@
+{
+  "gate": "STOP",
+  "selected_multiplier": null,
+  "seeds": [
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322
+  ],
+  "coverage": {
+    "1": 5,
+    "4": 6
+  },
+  "enough_sources": true,
+  "exact_continuations": true,
+  "doses": [
+    {
+      "multiplier": 2,
+      "by_scale": [
+        {
+          "scale": 1,
+          "seeds": 12,
+          "triggered": 5,
+          "base_hits": 12,
+          "arm_hits": 12,
+          "base_mean_steps": 1083.3333333333333,
+          "arm_mean_steps": 1083.3333333333333,
+          "mean_updates_saved": 0.0,
+          "triggered_mean_updates_saved": 0.0,
+          "improvement": 0.0,
+          "macro_difference": 0.0005973756157660141,
+          "mucus_recall_difference": 0.005243445692883902
+        },
+        {
+          "scale": 4,
+          "seeds": 12,
+          "triggered": 6,
+          "base_hits": 11,
+          "arm_hits": 11,
+          "base_mean_steps": 975.0,
+          "arm_mean_steps": 1000.0,
+          "mean_updates_saved": -25.0,
+          "triggered_mean_updates_saved": -50.0,
+          "improvement": -0.02564102564102564,
+          "macro_difference": 0.0009011280155581022,
+          "mucus_recall_difference": -0.000374531835205999
+        }
+      ],
+      "equal_scale_improvement": -0.01282051282051282,
+      "bootstrap_ci95": [
+        -0.040909090909090895,
+        0.0
+      ],
+      "success_guard": true,
+      "quality_guard": true,
+      "qualifies": false
+    },
+    {
+      "multiplier": 5,
+      "by_scale": [
+        {
+          "scale": 1,
+          "seeds": 12,
+          "triggered": 5,
+          "base_hits": 12,
+          "arm_hits": 12,
+          "base_mean_steps": 1083.3333333333333,
+          "arm_mean_steps": 1083.3333333333333,
+          "mean_updates_saved": 0.0,
+          "triggered_mean_updates_saved": 0.0,
+          "improvement": 0.0,
+          "macro_difference": 0.00030798827892538255,
+          "mucus_recall_difference": 0.0009363295880149743
+        },
+        {
+          "scale": 4,
+          "seeds": 12,
+          "triggered": 6,
+          "base_hits": 11,
+          "arm_hits": 11,
+          "base_mean_steps": 975.0,
+          "arm_mean_steps": 975.0,
+          "mean_updates_saved": 0.0,
+          "triggered_mean_updates_saved": 0.0,
+          "improvement": 0.0,
+          "macro_difference": 0.0008519722351856829,
+          "mucus_recall_difference": -0.0018726591760299764
+        }
+      ],
+      "equal_scale_improvement": 0.0,
+      "bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "success_guard": true,
+      "quality_guard": true,
+      "qualifies": false
+    }
+  ],
+  "manifest_sha256": "3d6f5264a9cac5cd9a7f991ce7b8d0de620158c79fba5678355b1d0be4dc8eae",
+  "sources_sha256": "c8f2cefda9f7f02b10b431282f5b294305e20c295726312df60b2efa15003901",
+  "use_reserve": false,
+  "sources": 11,
+  "distinct_triggered_seeds": 8,
+  "baselines": 24,
+  "branches": 33,
+  "continuation_grids": 220,
+  "baseline_grid_points": 1224,
+  "queue_span_seconds": 4658.214754,
+  "raw_integrity": {
+    "files": 3930,
+    "sha256": "e456b8ca84b5029e67445c80732d5ec47f1824516faa35a15506661aa0d3198d"
+  },
+  "analysis_sha256": {
+    "v2/mucus_report.py": "43bea5b23c5d3ad561cb95b8b2d1b250383b7ffa0d93b3860a172451e91cee69",
+    "v2/mucus_writeup.py": "2a99893b59180c58c4e4cb2625c4c6d9e5fa038af3450ae38f3618314623a683",
+    "v2/class_verify.py": "c00425a104533d10a6bb4a19aea288172561fdafdb9e062e7bbd78abd06793a6",
+    "v2/characterization.py": "845fcfb654bfceb8fa09bf7428f84690bf53c2f295b31d735093cb33bbb8641e",
+    "v2/report.py": "8fe11da0522d156b87f63c096bc94b9918adf2092927f8394c30f3a6742de5c2",
+    "test_mucus_phase2.py": "3a0473f01bfd5049da3571b433a01ec7d5dbb501e927f9e03c92f9023b6dfe29"
+  },
+  "costs": {
+    "baseline": {
+      "steps": 120000,
+      "presentations": 15360000,
+      "active_seconds": 3006.638437624206,
+      "training_seconds": 2586.9340656565037,
+      "monitoring_seconds": 388.63525535771623,
+      "last_setup_seconds": 9.136014539049938,
+      "failed_attempts": 0,
+      "failed_attempt_seconds": 0
+    },
+    "branch": {
+      "steps": 66000,
+      "presentations": 8448000,
+      "active_seconds": 1637.7159502931172,
+      "training_seconds": 1414.3290812780615,
+      "monitoring_seconds": 210.05714891396929,
+      "last_setup_seconds": 0.8077284948667511,
+      "failed_attempts": 0,
+      "failed_attempt_seconds": 0
+    }
+  },
+  "replay": {
+    "mps": {
+      "exact": 111,
+      "checked": 111,
+      "mucus_disagreements": 0
+    },
+    "cpu": {
+      "exact": 111,
+      "checked": 111,
+      "mucus_disagreements": 0
+    }
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "host_ram_bytes": 274877906944,
+  "available_at_start_bytes": 203391811584,
+  "mps_recommended_bytes": 239143780352,
+  "torch": "2.9.1",
+  "trials": [
+    {
+      "workers": 1,
+      "updates_per_worker": 100,
+      "aggregate_updates_per_second": 30.74165865166652,
+      "wall_seconds": 3.2529149169567972,
+      "workers_measured": [
+        {
+          "rank": 0,
+          "start": 938680.022717666,
+          "end": 938683.275632583,
+          "seconds": 3.2529149169567972,
+          "rss_bytes": 827310080,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 201584590848
+        }
+      ]
+    },
+    {
+      "workers": 2,
+      "updates_per_worker": 100,
+      "aggregate_updates_per_second": 48.673608182268865,
+      "wall_seconds": 4.10900295805186,
+      "workers_measured": [
+        {
+          "rank": 1,
+          "start": 938686.796566083,
+          "end": 938690.862358375,
+          "seconds": 4.065792292007245,
+          "rss_bytes": 906199040,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 198658408448
+        },
+        {
+          "rank": 0,
+          "start": 938686.796591166,
+          "end": 938690.905569041,
+          "seconds": 4.108977874973789,
+          "rss_bytes": 872857600,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 198660063232
+        }
+      ]
+    },
+    {
+      "workers": 4,
+      "updates_per_worker": 100,
+      "aggregate_updates_per_second": 108.52865789078166,
+      "wall_seconds": 3.685662457952276,
+      "workers_measured": [
+        {
+          "rank": 0,
+          "start": 938696.974774875,
+          "end": 938700.457291125,
+          "seconds": 3.482516249991022,
+          "rss_bytes": 880394240,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 194528624640
+        },
+        {
+          "rank": 2,
+          "start": 938696.97468125,
+          "end": 938700.614721916,
+          "seconds": 3.64004066598136,
+          "rss_bytes": 886030336,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 194528395264
+        },
+        {
+          "rank": 3,
+          "start": 938696.974741791,
+          "end": 938700.644473083,
+          "seconds": 3.6697312919422984,
+          "rss_bytes": 877543424,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 194527936512
+        },
+        {
+          "rank": 1,
+          "start": 938696.974712916,
+          "end": 938700.660343708,
+          "seconds": 3.6856307920534164,
+          "rss_bytes": 883507200,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 194527920128
+        }
+      ]
+    },
+    {
+      "workers": 4,
+      "updates_per_worker": 100,
+      "aggregate_updates_per_second": 106.14520829067624,
+      "wall_seconds": 3.7684225830016658,
+      "workers_measured": [
+        {
+          "rank": 1,
+          "start": 938704.504462333,
+          "end": 938707.963560333,
+          "seconds": 3.459097999962978,
+          "rss_bytes": 890978304,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 194507587584
+        },
+        {
+          "rank": 0,
+          "start": 938704.504395875,
+          "end": 938708.101810958,
+          "seconds": 3.5974150829715654,
+          "rss_bytes": 873578496,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 194507227136
+        },
+        {
+          "rank": 3,
+          "start": 938704.504439208,
+          "end": 938708.230442375,
+          "seconds": 3.7260031669866294,
+          "rss_bytes": 897892352,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 194507096064
+        },
+        {
+          "rank": 2,
+          "start": 938704.504417583,
+          "end": 938708.272818458,
+          "seconds": 3.7684008750366047,
+          "rss_bytes": 911228928,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 194507096064
+        }
+      ]
+    },
+    {
+      "workers": 2,
+      "updates_per_worker": 100,
+      "aggregate_updates_per_second": 48.51510426841472,
+      "wall_seconds": 4.12242749996949,
+      "workers_measured": [
+        {
+          "rank": 1,
+          "start": 938711.886966916,
+          "end": 938715.967920083,
+          "seconds": 4.080953166936524,
+          "rss_bytes": 849920000,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 198546784256
+        },
+        {
+          "rank": 0,
+          "start": 938711.886995958,
+          "end": 938716.009394416,
+          "seconds": 4.122398457955569,
+          "rss_bytes": 862699520,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 198547521536
+        }
+      ]
+    },
+    {
+      "workers": 1,
+      "updates_per_worker": 100,
+      "aggregate_updates_per_second": 30.46466380774372,
+      "wall_seconds": 3.2824915000237525,
+      "workers_measured": [
+        {
+          "rank": 0,
+          "start": 938719.199022708,
+          "end": 938722.481514208,
+          "seconds": 3.2824915000237525,
+          "rss_bytes": 823083008,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 201153888256
+        }
+      ]
+    },
+    {
+      "workers": 8,
+      "updates_per_worker": 100,
+      "aggregate_updates_per_second": 137.51268277804496,
+      "wall_seconds": 5.817645207978785,
+      "workers_measured": [
+        {
+          "rank": 0,
+          "start": 938730.803072208,
+          "end": 938736.043372375,
+          "seconds": 5.240300167002715,
+          "rss_bytes": 910114816,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185600081920
+        },
+        {
+          "rank": 2,
+          "start": 938730.803034166,
+          "end": 938736.120393916,
+          "seconds": 5.3173597500426695,
+          "rss_bytes": 922271744,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185615237120
+        },
+        {
+          "rank": 1,
+          "start": 938730.802858916,
+          "end": 938736.328934041,
+          "seconds": 5.526075124973431,
+          "rss_bytes": 896860160,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185918095360
+        },
+        {
+          "rank": 4,
+          "start": 938730.802994916,
+          "end": 938736.4693475,
+          "seconds": 5.666352584026754,
+          "rss_bytes": 883589120,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185917259776
+        },
+        {
+          "rank": 6,
+          "start": 938730.802936125,
+          "end": 938736.515347791,
+          "seconds": 5.712411666056141,
+          "rss_bytes": 887308288,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185733021696
+        },
+        {
+          "rank": 5,
+          "start": 938730.802788,
+          "end": 938736.515418416,
+          "seconds": 5.7126304160337895,
+          "rss_bytes": 906362880,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185733021696
+        },
+        {
+          "rank": 7,
+          "start": 938730.802819791,
+          "end": 938736.620358833,
+          "seconds": 5.817539041978307,
+          "rss_bytes": 904101888,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185213665280
+        },
+        {
+          "rank": 3,
+          "start": 938730.802895708,
+          "end": 938736.620433208,
+          "seconds": 5.817537499940954,
+          "rss_bytes": 923811840,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185213665280
+        }
+      ]
+    },
+    {
+      "workers": 8,
+      "updates_per_worker": 100,
+      "aggregate_updates_per_second": 146.587433104383,
+      "wall_seconds": 5.4574937500292435,
+      "workers_measured": [
+        {
+          "rank": 3,
+          "start": 938741.3836785,
+          "end": 938746.598295875,
+          "seconds": 5.214617375051603,
+          "rss_bytes": 897925120,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185276121088
+        },
+        {
+          "rank": 2,
+          "start": 938741.383517416,
+          "end": 938746.637988083,
+          "seconds": 5.25447066698689,
+          "rss_bytes": 919126016,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185274138624
+        },
+        {
+          "rank": 4,
+          "start": 938741.383607958,
+          "end": 938746.640835416,
+          "seconds": 5.257227458059788,
+          "rss_bytes": 913670144,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185274007552
+        },
+        {
+          "rank": 6,
+          "start": 938741.383552291,
+          "end": 938746.687209083,
+          "seconds": 5.303656792035326,
+          "rss_bytes": 910360576,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185269256192
+        },
+        {
+          "rank": 0,
+          "start": 938741.383485083,
+          "end": 938746.787132708,
+          "seconds": 5.403647625003941,
+          "rss_bytes": 926597120,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185269256192
+        },
+        {
+          "rank": 5,
+          "start": 938741.383456583,
+          "end": 938746.8326165,
+          "seconds": 5.449159916955978,
+          "rss_bytes": 903348224,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185269256192
+        },
+        {
+          "rank": 1,
+          "start": 938741.383715458,
+          "end": 938746.833127041,
+          "seconds": 5.4494115830166265,
+          "rss_bytes": 914685952,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185269256192
+        },
+        {
+          "rank": 7,
+          "start": 938741.383579041,
+          "end": 938746.840950333,
+          "seconds": 5.457371292053722,
+          "rss_bytes": 914112512,
+          "mps_bytes": 1133756416,
+          "available_host_bytes": 185269256192
+        }
+      ]
+    }
+  ],
+  "median_rates": {
+    "1": 30.60316122970512,
+    "2": 48.59435622534179,
+    "4": 107.33693309072895,
+    "8": 142.050057941214
+  },
+  "workers": 8
+}

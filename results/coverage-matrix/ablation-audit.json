@@ -1,0 +1,10 @@
+{
+  "stage": "ablation",
+  "manifest_sha256": "29d020d7af5e55fffac1b98f84b7c5e8112254badbfe84449b98f4447e233cba",
+  "physical": 93,
+  "logical": 99,
+  "observations": 4743,
+  "paired_seed_settings": 9,
+  "steps": 465000,
+  "summed_active_seconds": 22213.161968041095
+}

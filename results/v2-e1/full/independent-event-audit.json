@@ -1,0 +1,152 @@
+{
+  "protocol_sha256": "d716b97fe02ac331461b86d0b39d2dfd6dabe88d18733920b6ae4761883ff8db",
+  "benchmark_and_source_verified": true,
+  "train_val_cache_and_release_verified": true,
+  "checksummed_run_files": 1272,
+  "raw_checksum_index_sha256": "a32133b398db2fcd7d28de553f39b66b48796da2b6c46ebd8b3c05b95259cfb0",
+  "observations": 612,
+  "exact_rational_targets": {
+    "dermamnist": {
+      "accuracy": "3927/5020",
+      "balanced": "48042899/95295200"
+    },
+    "pathmnist": {
+      "accuracy": "2167/2501",
+      "balanced": "10165657491349134780359/11784620852382757953600"
+    }
+  },
+  "results": [
+    {
+      "run_id": "dermamnist-S1-seed11-9ca042b482",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 3600,
+      "target_confirm": 3800,
+      "raw_target_confirm": 4000,
+      "signed_delay": null,
+      "restricted_steps": 3800,
+      "qualifies": false
+    },
+    {
+      "run_id": "dermamnist-S3-seed11-84ea28c2e5",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 3200,
+      "target_confirm": 3400,
+      "raw_target_confirm": 4900,
+      "signed_delay": null,
+      "restricted_steps": 3400,
+      "qualifies": false
+    },
+    {
+      "run_id": "dermamnist-S3-seed22-ca90c8f102",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 1800,
+      "target_confirm": 2000,
+      "raw_target_confirm": 1600,
+      "signed_delay": null,
+      "restricted_steps": 2000,
+      "qualifies": false
+    },
+    {
+      "run_id": "dermamnist-S1-seed22-8d7b748f1a",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 2200,
+      "target_confirm": 2400,
+      "raw_target_confirm": 3700,
+      "signed_delay": null,
+      "restricted_steps": 2400,
+      "qualifies": false
+    },
+    {
+      "run_id": "dermamnist-S1-seed33-4bdc9876d3",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 3500,
+      "target_confirm": 3700,
+      "raw_target_confirm": 3200,
+      "signed_delay": null,
+      "restricted_steps": 3700,
+      "qualifies": false
+    },
+    {
+      "run_id": "dermamnist-S3-seed33-1a4d18eb40",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 2600,
+      "target_confirm": 2800,
+      "raw_target_confirm": 3700,
+      "signed_delay": null,
+      "restricted_steps": 2800,
+      "qualifies": false
+    },
+    {
+      "run_id": "pathmnist-S1-seed11-b4578141a6",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 1400,
+      "target_confirm": 1600,
+      "raw_target_confirm": 1600,
+      "signed_delay": null,
+      "restricted_steps": 1600,
+      "qualifies": false
+    },
+    {
+      "run_id": "pathmnist-S3-seed11-74ee2890c9",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 1400,
+      "target_confirm": 1600,
+      "raw_target_confirm": 1600,
+      "signed_delay": null,
+      "restricted_steps": 1600,
+      "qualifies": false
+    },
+    {
+      "run_id": "pathmnist-S3-seed22-6e54eb551a",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 1300,
+      "target_confirm": 1500,
+      "raw_target_confirm": 1500,
+      "signed_delay": null,
+      "restricted_steps": 1500,
+      "qualifies": false
+    },
+    {
+      "run_id": "pathmnist-S1-seed22-1a5cc253cb",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 1200,
+      "target_confirm": 1400,
+      "raw_target_confirm": 1500,
+      "signed_delay": null,
+      "restricted_steps": 1400,
+      "qualifies": false
+    },
+    {
+      "run_id": "pathmnist-S1-seed33-64c58fde8a",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 1500,
+      "target_confirm": 1700,
+      "raw_target_confirm": 1700,
+      "signed_delay": null,
+      "restricted_steps": 1700,
+      "qualifies": false
+    },
+    {
+      "run_id": "pathmnist-S3-seed33-9120e4796e",
+      "fit_onset": null,
+      "fit_confirm": null,
+      "target_onset": 1700,
+      "target_confirm": 1900,
+      "raw_target_confirm": 1600,
+      "signed_delay": null,
+      "restricted_steps": 1900,
+      "qualifies": false
+    }
+  ]
+}

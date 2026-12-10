@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-09T05:34:08.227105+00:00",
+  "specification": {
+    "manifest_sha256": "3d6f5264a9cac5cd9a7f991ce7b8d0de620158c79fba5678355b1d0be4dc8eae",
+    "core_coverage": {
+      "1": 5,
+      "4": 6
+    },
+    "use_reserve": false,
+    "seeds": [
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322
+    ]
+  }
+}

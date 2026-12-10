@@ -1,0 +1,952 @@
+[
+  {
+    "run_id": "pathmnist-S2-seed211-2d6474f1d4",
+    "seed": 211,
+    "scale": 1,
+    "step": 500,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed211-2d6474f1d4",
+    "seed": 211,
+    "scale": 1,
+    "step": 600,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed211-2d6474f1d4",
+    "seed": 211,
+    "scale": 1,
+    "step": 600,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed211-2d6474f1d4",
+    "seed": 211,
+    "scale": 1,
+    "step": 800,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed211-2d6474f1d4",
+    "seed": 211,
+    "scale": 1,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed211-2d6474f1d4",
+    "seed": 211,
+    "scale": 1,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed211-39006f6155",
+    "seed": 211,
+    "scale": 4,
+    "step": 500,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed211-39006f6155",
+    "seed": 211,
+    "scale": 4,
+    "step": 1100,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed211-39006f6155",
+    "seed": 211,
+    "scale": 4,
+    "step": 1200,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed211-39006f6155",
+    "seed": 211,
+    "scale": 4,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed211-39006f6155",
+    "seed": 211,
+    "scale": 4,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed212-a32c258f35",
+    "seed": 212,
+    "scale": 4,
+    "step": 400,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed212-a32c258f35",
+    "seed": 212,
+    "scale": 4,
+    "step": 800,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed212-a32c258f35",
+    "seed": 212,
+    "scale": 4,
+    "step": 2100,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed212-a32c258f35",
+    "seed": 212,
+    "scale": 4,
+    "step": 2800,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed212-a32c258f35",
+    "seed": 212,
+    "scale": 4,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed212-a32c258f35",
+    "seed": 212,
+    "scale": 4,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed212-225e6e20e5",
+    "seed": 212,
+    "scale": 1,
+    "step": 800,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed212-225e6e20e5",
+    "seed": 212,
+    "scale": 1,
+    "step": 800,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed212-225e6e20e5",
+    "seed": 212,
+    "scale": 1,
+    "step": 1400,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed212-225e6e20e5",
+    "seed": 212,
+    "scale": 1,
+    "step": 3100,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed212-225e6e20e5",
+    "seed": 212,
+    "scale": 1,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed212-225e6e20e5",
+    "seed": 212,
+    "scale": 1,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed213-93d99c8377",
+    "seed": 213,
+    "scale": 1,
+    "step": 500,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed213-93d99c8377",
+    "seed": 213,
+    "scale": 1,
+    "step": 700,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed213-93d99c8377",
+    "seed": 213,
+    "scale": 1,
+    "step": 900,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed213-93d99c8377",
+    "seed": 213,
+    "scale": 1,
+    "step": 2100,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed213-93d99c8377",
+    "seed": 213,
+    "scale": 1,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed213-93d99c8377",
+    "seed": 213,
+    "scale": 1,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed213-65b88f2ef1",
+    "seed": 213,
+    "scale": 4,
+    "step": 400,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed213-65b88f2ef1",
+    "seed": 213,
+    "scale": 4,
+    "step": 700,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed213-65b88f2ef1",
+    "seed": 213,
+    "scale": 4,
+    "step": 1300,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed213-65b88f2ef1",
+    "seed": 213,
+    "scale": 4,
+    "step": 1700,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed213-65b88f2ef1",
+    "seed": 213,
+    "scale": 4,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed213-65b88f2ef1",
+    "seed": 213,
+    "scale": 4,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed214-84ba10dfde",
+    "seed": 214,
+    "scale": 4,
+    "step": 500,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed214-84ba10dfde",
+    "seed": 214,
+    "scale": 4,
+    "step": 600,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed214-84ba10dfde",
+    "seed": 214,
+    "scale": 4,
+    "step": 600,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed214-84ba10dfde",
+    "seed": 214,
+    "scale": 4,
+    "step": 3000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed214-84ba10dfde",
+    "seed": 214,
+    "scale": 4,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed214-84ba10dfde",
+    "seed": 214,
+    "scale": 4,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed214-759306c995",
+    "seed": 214,
+    "scale": 1,
+    "step": 700,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed214-759306c995",
+    "seed": 214,
+    "scale": 1,
+    "step": 700,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed214-759306c995",
+    "seed": 214,
+    "scale": 1,
+    "step": 800,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed214-759306c995",
+    "seed": 214,
+    "scale": 1,
+    "step": 1700,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed214-759306c995",
+    "seed": 214,
+    "scale": 1,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed214-759306c995",
+    "seed": 214,
+    "scale": 1,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed215-6f207f0bc5",
+    "seed": 215,
+    "scale": 1,
+    "step": 600,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed215-6f207f0bc5",
+    "seed": 215,
+    "scale": 1,
+    "step": 900,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed215-6f207f0bc5",
+    "seed": 215,
+    "scale": 1,
+    "step": 1100,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed215-6f207f0bc5",
+    "seed": 215,
+    "scale": 1,
+    "step": 1700,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed215-6f207f0bc5",
+    "seed": 215,
+    "scale": 1,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed215-6f207f0bc5",
+    "seed": 215,
+    "scale": 1,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed215-fdfd5b344f",
+    "seed": 215,
+    "scale": 4,
+    "step": 600,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed215-fdfd5b344f",
+    "seed": 215,
+    "scale": 4,
+    "step": 700,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed215-fdfd5b344f",
+    "seed": 215,
+    "scale": 4,
+    "step": 800,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed215-fdfd5b344f",
+    "seed": 215,
+    "scale": 4,
+    "step": 2400,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed215-fdfd5b344f",
+    "seed": 215,
+    "scale": 4,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed215-fdfd5b344f",
+    "seed": 215,
+    "scale": 4,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed216-bf4c339281",
+    "seed": 216,
+    "scale": 4,
+    "step": 400,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed216-bf4c339281",
+    "seed": 216,
+    "scale": 4,
+    "step": 700,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed216-bf4c339281",
+    "seed": 216,
+    "scale": 4,
+    "step": 1100,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed216-bf4c339281",
+    "seed": 216,
+    "scale": 4,
+    "step": 1300,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed216-bf4c339281",
+    "seed": 216,
+    "scale": 4,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed216-bf4c339281",
+    "seed": 216,
+    "scale": 4,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed216-79b42bbad7",
+    "seed": 216,
+    "scale": 1,
+    "step": 500,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed216-79b42bbad7",
+    "seed": 216,
+    "scale": 1,
+    "step": 600,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed216-79b42bbad7",
+    "seed": 216,
+    "scale": 1,
+    "step": 600,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed216-79b42bbad7",
+    "seed": 216,
+    "scale": 1,
+    "step": 1400,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed216-79b42bbad7",
+    "seed": 216,
+    "scale": 1,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed216-79b42bbad7",
+    "seed": 216,
+    "scale": 1,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed217-01070bd9f1",
+    "seed": 217,
+    "scale": 1,
+    "step": 600,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed217-01070bd9f1",
+    "seed": 217,
+    "scale": 1,
+    "step": 700,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed217-01070bd9f1",
+    "seed": 217,
+    "scale": 1,
+    "step": 800,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed217-01070bd9f1",
+    "seed": 217,
+    "scale": 1,
+    "step": 1600,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed217-01070bd9f1",
+    "seed": 217,
+    "scale": 1,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed217-01070bd9f1",
+    "seed": 217,
+    "scale": 1,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed217-083b605dfc",
+    "seed": 217,
+    "scale": 4,
+    "step": 500,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed217-083b605dfc",
+    "seed": 217,
+    "scale": 4,
+    "step": 600,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed217-083b605dfc",
+    "seed": 217,
+    "scale": 4,
+    "step": 1200,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed217-083b605dfc",
+    "seed": 217,
+    "scale": 4,
+    "step": 2300,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed217-083b605dfc",
+    "seed": 217,
+    "scale": 4,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed217-083b605dfc",
+    "seed": 217,
+    "scale": 4,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed218-f3f29ea6b9",
+    "seed": 218,
+    "scale": 4,
+    "step": 500,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed218-f3f29ea6b9",
+    "seed": 218,
+    "scale": 4,
+    "step": 700,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed218-f3f29ea6b9",
+    "seed": 218,
+    "scale": 4,
+    "step": 1400,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed218-f3f29ea6b9",
+    "seed": 218,
+    "scale": 4,
+    "step": 1800,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed218-f3f29ea6b9",
+    "seed": 218,
+    "scale": 4,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S4-seed218-f3f29ea6b9",
+    "seed": 218,
+    "scale": 4,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed218-fcc9d0e0c0",
+    "seed": 218,
+    "scale": 1,
+    "step": 500,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed218-fcc9d0e0c0",
+    "seed": 218,
+    "scale": 1,
+    "step": 1100,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed218-fcc9d0e0c0",
+    "seed": 218,
+    "scale": 1,
+    "step": 1200,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed218-fcc9d0e0c0",
+    "seed": 218,
+    "scale": 1,
+    "step": 2700,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed218-fcc9d0e0c0",
+    "seed": 218,
+    "scale": 1,
+    "step": 5000,
+    "split": "probe",
+    "examples": 1000,
+    "match": true,
+    "l1": 0
+  },
+  {
+    "run_id": "pathmnist-S2-seed218-fcc9d0e0c0",
+    "seed": 218,
+    "scale": 1,
+    "step": 5000,
+    "split": "score",
+    "examples": 5002,
+    "match": true,
+    "l1": 0
+  }
+]

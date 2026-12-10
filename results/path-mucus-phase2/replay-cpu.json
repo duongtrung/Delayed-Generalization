@@ -1,0 +1,1001 @@
+[
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed311-1ed1464616",
+    "step": 700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed311-1ed1464616",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed311-1ed1464616-u0400/decay-x1",
+    "step": 700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed311-1ed1464616-u0400/decay-x1",
+    "step": 2400,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed311-1ed1464616-u0400/decay-x2",
+    "step": 700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed311-1ed1464616-u0400/decay-x2",
+    "step": 2400,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed311-1ed1464616-u0400/decay-x5",
+    "step": 700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed311-1ed1464616-u0400/decay-x5",
+    "step": 2400,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed311-cb3d101f7e",
+    "step": 900,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed311-cb3d101f7e",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed311-cb3d101f7e-u0400/decay-x1",
+    "step": 900,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed311-cb3d101f7e-u0400/decay-x1",
+    "step": 2400,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed311-cb3d101f7e-u0400/decay-x2",
+    "step": 900,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed311-cb3d101f7e-u0400/decay-x2",
+    "step": 2400,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed311-cb3d101f7e-u0400/decay-x5",
+    "step": 900,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed311-cb3d101f7e-u0400/decay-x5",
+    "step": 2400,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed312-82c5ce5b3c",
+    "step": 1100,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed312-82c5ce5b3c",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed312-82c5ce5b3c-u0500/decay-x1",
+    "step": 1100,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed312-82c5ce5b3c-u0500/decay-x1",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed312-82c5ce5b3c-u0500/decay-x2",
+    "step": 1100,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed312-82c5ce5b3c-u0500/decay-x2",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed312-82c5ce5b3c-u0500/decay-x5",
+    "step": 1100,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed312-82c5ce5b3c-u0500/decay-x5",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed312-d6428c641a",
+    "step": 1100,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed312-d6428c641a",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed313-7f3d3a5a1d",
+    "step": 1100,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed313-7f3d3a5a1d",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed313-7f3d3a5a1d-u0400/decay-x1",
+    "step": 1100,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed313-7f3d3a5a1d-u0400/decay-x1",
+    "step": 2400,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed313-7f3d3a5a1d-u0400/decay-x2",
+    "step": 1100,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed313-7f3d3a5a1d-u0400/decay-x2",
+    "step": 2400,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed313-7f3d3a5a1d-u0400/decay-x5",
+    "step": 1100,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed313-7f3d3a5a1d-u0400/decay-x5",
+    "step": 2400,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed313-d8b4e06baa",
+    "step": 2700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed313-d8b4e06baa",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed313-d8b4e06baa-u0500/decay-x1",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed313-d8b4e06baa-u0500/decay-x2",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed313-d8b4e06baa-u0500/decay-x5",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed314-5e9060e9c4",
+    "step": 500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed314-5e9060e9c4",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed314-24a676b7a1",
+    "step": 800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed314-24a676b7a1",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed314-24a676b7a1-u0500/decay-x1",
+    "step": 800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed314-24a676b7a1-u0500/decay-x1",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed314-24a676b7a1-u0500/decay-x2",
+    "step": 800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed314-24a676b7a1-u0500/decay-x2",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed314-24a676b7a1-u0500/decay-x5",
+    "step": 800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed314-24a676b7a1-u0500/decay-x5",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed315-06b1297ef1",
+    "step": 1000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed315-06b1297ef1",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed315-23d3fcb663",
+    "step": 800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed315-23d3fcb663",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed315-23d3fcb663-u0500/decay-x1",
+    "step": 800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed315-23d3fcb663-u0500/decay-x1",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed315-23d3fcb663-u0500/decay-x2",
+    "step": 800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed315-23d3fcb663-u0500/decay-x2",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed315-23d3fcb663-u0500/decay-x5",
+    "step": 800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed315-23d3fcb663-u0500/decay-x5",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed316-d71c9a6b85",
+    "step": 1000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed316-d71c9a6b85",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed316-310021dfbc",
+    "step": 1100,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed316-310021dfbc",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed317-1612a5c9cb",
+    "step": 2000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed317-1612a5c9cb",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed317-1612a5c9cb-u1700/decay-x1",
+    "step": 2000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed317-1612a5c9cb-u1700/decay-x1",
+    "step": 3700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed317-1612a5c9cb-u1700/decay-x2",
+    "step": 2000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed317-1612a5c9cb-u1700/decay-x2",
+    "step": 3700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed317-1612a5c9cb-u1700/decay-x5",
+    "step": 2000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed317-1612a5c9cb-u1700/decay-x5",
+    "step": 3700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed317-e3bd5bb2ff",
+    "step": 800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed317-e3bd5bb2ff",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed318-7ae85a24a5",
+    "step": 1300,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed318-7ae85a24a5",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed318-7ae85a24a5-u0500/decay-x1",
+    "step": 1300,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed318-7ae85a24a5-u0500/decay-x1",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed318-7ae85a24a5-u0500/decay-x2",
+    "step": 1600,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed318-7ae85a24a5-u0500/decay-x2",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed318-7ae85a24a5-u0500/decay-x5",
+    "step": 1300,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed318-7ae85a24a5-u0500/decay-x5",
+    "step": 2500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed318-c4d6716434",
+    "step": 1700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed318-c4d6716434",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed318-c4d6716434-u1000/decay-x1",
+    "step": 1700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed318-c4d6716434-u1000/decay-x1",
+    "step": 3000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed318-c4d6716434-u1000/decay-x2",
+    "step": 1700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed318-c4d6716434-u1000/decay-x2",
+    "step": 3000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed318-c4d6716434-u1000/decay-x5",
+    "step": 1700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S2-seed318-c4d6716434-u1000/decay-x5",
+    "step": 3000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed319-dd37d08294",
+    "step": 900,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed319-dd37d08294",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed319-d7f5b2ccf0",
+    "step": 600,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed319-d7f5b2ccf0",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed320-1cab66d8e2",
+    "step": 500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed320-1cab66d8e2",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed320-092cf84d15",
+    "step": 900,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed320-092cf84d15",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed321-a476b9a59d",
+    "step": 700,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed321-a476b9a59d",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed321-0d6971cb60",
+    "step": 1200,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed321-0d6971cb60",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed321-0d6971cb60-u0800/decay-x1",
+    "step": 1200,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed321-0d6971cb60-u0800/decay-x1",
+    "step": 2800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed321-0d6971cb60-u0800/decay-x2",
+    "step": 1200,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed321-0d6971cb60-u0800/decay-x2",
+    "step": 2800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed321-0d6971cb60-u0800/decay-x5",
+    "step": 1200,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/branches/pathmnist-S4-seed321-0d6971cb60-u0800/decay-x5",
+    "step": 2800,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed322-2fb11e317c",
+    "step": 500,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed322-2fb11e317c",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed322-da4c567015",
+    "step": 1000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  },
+  {
+    "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed322-da4c567015",
+    "step": 5000,
+    "device": "cpu",
+    "n": 5002,
+    "exact": true,
+    "l1": 0,
+    "mucus_correct_delta": 0
+  }
+]

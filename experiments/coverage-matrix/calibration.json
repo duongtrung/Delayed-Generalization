@@ -1,0 +1,599 @@
+{
+  "created": "2026-12-09T07:54:02.265466+00:00",
+  "spec": {
+    "protocol_sha256": "9e4c2282e92644a78f26d4fd44580ef0ff27cb1cad5ecfb5524d5e5b1593df5e",
+    "payload": {
+      "source_sha256": "e123f49d50c58b51bf31eca59a2c4d8dd3364dd58f7e23e83dc93466d17e537f",
+      "cells": [
+        {
+          "setting": "N28",
+          "seed": 71,
+          "method": "default",
+          "config": {
+            "dataset": "pneumoniamnist",
+            "size": 28,
+            "arch": "resnet18",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 71,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 32,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 2000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "8e19393468ce4d90754b",
+          "targets": null
+        },
+        {
+          "setting": "N28",
+          "seed": 72,
+          "method": "default",
+          "config": {
+            "dataset": "pneumoniamnist",
+            "size": 28,
+            "arch": "resnet18",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 72,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 32,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 2000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "a67a97c14adc439a9490",
+          "targets": null
+        },
+        {
+          "setting": "N28",
+          "seed": 73,
+          "method": "default",
+          "config": {
+            "dataset": "pneumoniamnist",
+            "size": 28,
+            "arch": "resnet18",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 73,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 32,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 2000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "d9e11ac16f1b267b3905",
+          "targets": null
+        },
+        {
+          "setting": "CF",
+          "seed": 71,
+          "method": "default",
+          "config": {
+            "dataset": "cifar10",
+            "size": 32,
+            "arch": "cnn",
+            "scenario": "S1",
+            "scale": 1,
+            "seed": 71,
+            "device": "mps",
+            "augmentation": "horizontal_flip",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "b0f2902652bef39dba56",
+          "targets": null
+        },
+        {
+          "setting": "CF",
+          "seed": 72,
+          "method": "default",
+          "config": {
+            "dataset": "cifar10",
+            "size": 32,
+            "arch": "cnn",
+            "scenario": "S1",
+            "scale": 1,
+            "seed": 72,
+            "device": "mps",
+            "augmentation": "horizontal_flip",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "f8e9abac42c4d53b8f72",
+          "targets": null
+        },
+        {
+          "setting": "CF",
+          "seed": 73,
+          "method": "default",
+          "config": {
+            "dataset": "cifar10",
+            "size": 32,
+            "arch": "cnn",
+            "scenario": "S1",
+            "scale": 1,
+            "seed": 73,
+            "device": "mps",
+            "augmentation": "horizontal_flip",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "b501776acdadddc20f1e",
+          "targets": null
+        },
+        {
+          "setting": "O64",
+          "seed": 71,
+          "method": "default",
+          "config": {
+            "dataset": "octmnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 71,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "f5d81d704f1c824ea7b7",
+          "targets": null
+        },
+        {
+          "setting": "O64",
+          "seed": 72,
+          "method": "default",
+          "config": {
+            "dataset": "octmnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 72,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "776a5b12f8b8f6d92e99",
+          "targets": null
+        },
+        {
+          "setting": "O64",
+          "seed": 73,
+          "method": "default",
+          "config": {
+            "dataset": "octmnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 73,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "face3ebb5e62e0584c27",
+          "targets": null
+        },
+        {
+          "setting": "O28",
+          "seed": 71,
+          "method": "default",
+          "config": {
+            "dataset": "octmnist",
+            "size": 28,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 71,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "c419cd4ba890a8fb709c",
+          "targets": null
+        },
+        {
+          "setting": "O28",
+          "seed": 72,
+          "method": "default",
+          "config": {
+            "dataset": "octmnist",
+            "size": 28,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 72,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "cb726239d5625fde168d",
+          "targets": null
+        },
+        {
+          "setting": "O28",
+          "seed": 73,
+          "method": "default",
+          "config": {
+            "dataset": "octmnist",
+            "size": 28,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 73,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "898346f2a0a2112ae8fa",
+          "targets": null
+        },
+        {
+          "setting": "N64",
+          "seed": 71,
+          "method": "default",
+          "config": {
+            "dataset": "pneumoniamnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 71,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "96aeb2b30abf8cfbf073",
+          "targets": null
+        },
+        {
+          "setting": "N64",
+          "seed": 72,
+          "method": "default",
+          "config": {
+            "dataset": "pneumoniamnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 72,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "bbc55e27e029da839202",
+          "targets": null
+        },
+        {
+          "setting": "N64",
+          "seed": 73,
+          "method": "default",
+          "config": {
+            "dataset": "pneumoniamnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 73,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "9cc1b39e27db492a5f8c",
+          "targets": null
+        },
+        {
+          "setting": "PM",
+          "seed": 71,
+          "method": "default",
+          "config": {
+            "dataset": "pathmnist",
+            "size": 28,
+            "arch": "mlp",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 71,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "876dd9534077ebab73e4",
+          "targets": null
+        },
+        {
+          "setting": "PM",
+          "seed": 72,
+          "method": "default",
+          "config": {
+            "dataset": "pathmnist",
+            "size": 28,
+            "arch": "mlp",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 72,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "0d78b8211e961ce6e1d5",
+          "targets": null
+        },
+        {
+          "setting": "PM",
+          "seed": 73,
+          "method": "default",
+          "config": {
+            "dataset": "pathmnist",
+            "size": 28,
+            "arch": "mlp",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 73,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "798fb51405e913904435",
+          "targets": null
+        },
+        {
+          "setting": "D28",
+          "seed": 71,
+          "method": "default",
+          "config": {
+            "dataset": "dermamnist",
+            "size": 28,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 71,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "c9c3c533203dc28003ce",
+          "targets": null
+        },
+        {
+          "setting": "D28",
+          "seed": 72,
+          "method": "default",
+          "config": {
+            "dataset": "dermamnist",
+            "size": 28,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 72,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "6140f1186bfcd05228bf",
+          "targets": null
+        },
+        {
+          "setting": "D28",
+          "seed": 73,
+          "method": "default",
+          "config": {
+            "dataset": "dermamnist",
+            "size": 28,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 73,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "feb53f1be19f87b1ca36",
+          "targets": null
+        }
+      ]
+    }
+  }
+}

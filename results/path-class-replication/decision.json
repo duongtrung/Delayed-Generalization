@@ -1,0 +1,385 @@
+{
+  "gate": "PASS",
+  "classes": {
+    "MUC": {
+      "joint_seeds": [
+        211,
+        213,
+        215,
+        216,
+        217,
+        218
+      ],
+      "joint_positive": 6,
+      "assigned": 8,
+      "reproduced": true,
+      "ci95": [
+        0.3491442055871758,
+        0.9681459737500557
+      ]
+    },
+    "NORM": {
+      "joint_seeds": [
+        212,
+        213,
+        214,
+        215,
+        217,
+        218
+      ],
+      "joint_positive": 6,
+      "assigned": 8,
+      "reproduced": true,
+      "ci95": [
+        0.3491442055871758,
+        0.9681459737500557
+      ]
+    }
+  },
+  "eligible_classes": [
+    "MUC",
+    "NORM"
+  ],
+  "by_scale": [
+    {
+      "class_name": "MUC",
+      "scale": 1,
+      "assigned": 8,
+      "orders": {
+        "train_first": 6,
+        "tie": 2
+      },
+      "finite_lags": {
+        "n": 8,
+        "median": 300.0,
+        "min": 0,
+        "max": 900
+      },
+      "positive_lags": {
+        "n": 6,
+        "median": 350.0,
+        "min": 200,
+        "max": 900
+      },
+      "positive_ci95": [
+        0.3491442055871758,
+        0.9681459737500557
+      ],
+      "long_lags": 2,
+      "retained_training_among_positives": 6,
+      "retained_scoring_among_positives": 6,
+      "final_scoring_recall": {
+        "n": 8,
+        "median": 0.8146067415730338,
+        "min": 0.7797752808988764,
+        "max": 0.851685393258427
+      }
+    },
+    {
+      "class_name": "MUC",
+      "scale": 4,
+      "assigned": 8,
+      "orders": {
+        "train_first": 7,
+        "tie": 1
+      },
+      "finite_lags": {
+        "n": 8,
+        "median": 650.0,
+        "min": 0,
+        "max": 1700
+      },
+      "positive_lags": {
+        "n": 7,
+        "median": 700,
+        "min": 100,
+        "max": 1700
+      },
+      "positive_ci95": [
+        0.4734903291248362,
+        0.9968402764687477
+      ],
+      "long_lags": 6,
+      "retained_training_among_positives": 7,
+      "retained_scoring_among_positives": 6,
+      "final_scoring_recall": {
+        "n": 8,
+        "median": 0.8089887640449438,
+        "min": 0.6134831460674157,
+        "max": 0.8449438202247191
+      }
+    },
+    {
+      "class_name": "NORM",
+      "scale": 1,
+      "assigned": 8,
+      "orders": {
+        "tie": 2,
+        "train_first": 6
+      },
+      "finite_lags": {
+        "n": 8,
+        "median": 900.0,
+        "min": 0,
+        "max": 1700
+      },
+      "positive_lags": {
+        "n": 6,
+        "median": 1150.0,
+        "min": 600,
+        "max": 1700
+      },
+      "positive_ci95": [
+        0.3491442055871758,
+        0.9681459737500557
+      ],
+      "long_lags": 6,
+      "retained_training_among_positives": 6,
+      "retained_scoring_among_positives": 5,
+      "final_scoring_recall": {
+        "n": 8,
+        "median": 0.8196347031963471,
+        "min": 0.7420091324200914,
+        "max": 0.8789954337899544
+      }
+    },
+    {
+      "class_name": "NORM",
+      "scale": 4,
+      "assigned": 8,
+      "orders": {
+        "train_first": 8
+      },
+      "finite_lags": {
+        "n": 8,
+        "median": 1250.0,
+        "min": 600,
+        "max": 2500
+      },
+      "positive_lags": {
+        "n": 8,
+        "median": 1250.0,
+        "min": 600,
+        "max": 2500
+      },
+      "positive_ci95": [
+        0.6305833524471808,
+        1.0
+      ],
+      "long_lags": 8,
+      "retained_training_among_positives": 7,
+      "retained_scoring_among_positives": 7,
+      "final_scoring_recall": {
+        "n": 8,
+        "median": 0.7990867579908676,
+        "min": 0.7420091324200914,
+        "max": 0.8493150684931506
+      }
+    },
+    {
+      "class_name": "ADI",
+      "scale": 1,
+      "assigned": 8,
+      "orders": {
+        "tie": 8
+      },
+      "finite_lags": {
+        "n": 8,
+        "median": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "positive_lags": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "positive_ci95": [
+        0.0,
+        0.36941664755281917
+      ],
+      "long_lags": 0,
+      "retained_training_among_positives": 0,
+      "retained_scoring_among_positives": 0,
+      "final_scoring_recall": {
+        "n": 8,
+        "median": 0.9586538461538462,
+        "min": 0.9403846153846154,
+        "max": 0.9788461538461538
+      }
+    },
+    {
+      "class_name": "ADI",
+      "scale": 4,
+      "assigned": 8,
+      "orders": {
+        "tie": 8
+      },
+      "finite_lags": {
+        "n": 8,
+        "median": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "positive_lags": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "positive_ci95": [
+        0.0,
+        0.36941664755281917
+      ],
+      "long_lags": 0,
+      "retained_training_among_positives": 0,
+      "retained_scoring_among_positives": 0,
+      "final_scoring_recall": {
+        "n": 8,
+        "median": 0.9663461538461539,
+        "min": 0.9519230769230769,
+        "max": 0.9788461538461538
+      }
+    }
+  ],
+  "manifest_sha256": "c163eba7339b8dc1f11594641256cd6ac0b56a3cc3a2905d99177ff216b1edd1",
+  "source_sha256": "04a1eb2de415e520fd477d6a1a3ebe1cb1742c507a9148c3f76369d75fff7508",
+  "completed": 16,
+  "planned": 16,
+  "steps": 80000,
+  "presentations": 10240000,
+  "evaluation_points": 816,
+  "failed_attempts": 0,
+  "seconds": 3291.3618188727414,
+  "raw_integrity": {
+    "files": 1696,
+    "sha256": "407fc023b62f30bca73382c4dd21cbe13884c4c875709f375ba9556ddec1b9ee"
+  },
+  "sensitivity": {
+    "7/10-p3": {
+      "gate": "STOP",
+      "classes": {
+        "MUC": {
+          "joint_seeds": [
+            211,
+            212,
+            216,
+            218
+          ],
+          "joint_positive": 4,
+          "assigned": 8,
+          "reproduced": false
+        },
+        "NORM": {
+          "joint_seeds": [
+            212,
+            213,
+            214,
+            215,
+            218
+          ],
+          "joint_positive": 5,
+          "assigned": 8,
+          "reproduced": false
+        }
+      },
+      "eligible_classes": []
+    },
+    "4/5-p3": {
+      "gate": "REVISE",
+      "classes": {
+        "MUC": {
+          "joint_seeds": [
+            211,
+            213,
+            215,
+            216,
+            217,
+            218
+          ],
+          "joint_positive": 6,
+          "assigned": 8,
+          "reproduced": true
+        },
+        "NORM": {
+          "joint_seeds": [
+            216,
+            218
+          ],
+          "joint_positive": 2,
+          "assigned": 8,
+          "reproduced": false
+        }
+      },
+      "eligible_classes": [
+        "MUC"
+      ]
+    },
+    "3/4-p2": {
+      "gate": "STOP",
+      "classes": {
+        "MUC": {
+          "joint_seeds": [
+            213,
+            216,
+            217,
+            218
+          ],
+          "joint_positive": 4,
+          "assigned": 8,
+          "reproduced": false
+        },
+        "NORM": {
+          "joint_seeds": [
+            212,
+            213,
+            214,
+            217,
+            218
+          ],
+          "joint_positive": 5,
+          "assigned": 8,
+          "reproduced": false
+        }
+      },
+      "eligible_classes": []
+    },
+    "3/4-p4": {
+      "gate": "PASS",
+      "classes": {
+        "MUC": {
+          "joint_seeds": [
+            211,
+            213,
+            215,
+            216,
+            217,
+            218
+          ],
+          "joint_positive": 6,
+          "assigned": 8,
+          "reproduced": true
+        },
+        "NORM": {
+          "joint_seeds": [
+            211,
+            212,
+            213,
+            214,
+            215,
+            217,
+            218
+          ],
+          "joint_positive": 7,
+          "assigned": 8,
+          "reproduced": true
+        }
+      },
+      "eligible_classes": [
+        "MUC",
+        "NORM"
+      ]
+    }
+  }
+}

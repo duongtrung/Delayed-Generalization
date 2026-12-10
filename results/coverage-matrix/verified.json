@@ -1,0 +1,12 @@
+{
+  "completed": "2026-12-09T12:12:32.395995+00:00",
+  "source_files": {
+    "physical_run_directories": 655,
+    "raw_files": 54832,
+    "bytes": 172568767264,
+    "index_sha256": "d989f36e73b853d1dcbe32b274891d658b9746183afbae675c7021631f070429"
+  },
+  "controller_decisions": 8892,
+  "paper": "output/pdf/ami2027.pdf",
+  "tests": "results/coverage-matrix/tests-native-final.txt"
+}

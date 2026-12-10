@@ -1,0 +1,10 @@
+{
+  "stage": "calibration",
+  "manifest_sha256": "e552ef9bcc7e4039c4fe4af5022023a59a589d31f1dbd3d2370bea5375489c7d",
+  "physical": 21,
+  "logical": 21,
+  "observations": 981,
+  "paired_seed_settings": 21,
+  "steps": 96000,
+  "summed_active_seconds": 2720.7025722932303
+}

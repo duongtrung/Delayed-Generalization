@@ -1,0 +1,477 @@
+{
+  "created": "2026-12-09T09:28:55.268896+00:00",
+  "spec": {
+    "protocol_sha256": "9e4c2282e92644a78f26d4fd44580ef0ff27cb1cad5ecfb5524d5e5b1593df5e",
+    "payload": {
+      "source_sha256": "e123f49d50c58b51bf31eca59a2c4d8dd3364dd58f7e23e83dc93466d17e537f",
+      "cells": [
+        {
+          "setting": "P2",
+          "seed": 151,
+          "method": "reference",
+          "config": {
+            "dataset": "pathmnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 151,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "daar",
+              "lr": 0.001,
+              "decay": 0.01,
+              "gain": 5
+            },
+            "monitor": "common",
+            "target": 0.7882612165204428
+          },
+          "id": "fce0153cefb4179fa243",
+          "targets": {
+            "balanced": {
+              "floor": 0.1111111111111111,
+              "reference": 0.8635001171214794,
+              "peaks": [
+                0.8635001171214794,
+                0.8616365076572357,
+                0.8649181104899383
+              ],
+              "value": 0.7882612165204428,
+              "informative": true
+            },
+            "accuracy": {
+              "floor": 0.14314274290283888,
+              "reference": 0.8642542982806877,
+              "peaks": [
+                0.8626549380247901,
+                0.8642542982806877,
+                0.867453018792483
+              ],
+              "value": 0.7921431427429028,
+              "informative": true
+            }
+          }
+        },
+        {
+          "setting": "P2",
+          "seed": 151,
+          "method": "conventional",
+          "config": {
+            "dataset": "pathmnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 151,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.003,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "1d021ce72b33c08ecbad",
+          "targets": {
+            "balanced": {
+              "floor": 0.1111111111111111,
+              "reference": 0.8635001171214794,
+              "peaks": [
+                0.8635001171214794,
+                0.8616365076572357,
+                0.8649181104899383
+              ],
+              "value": 0.7882612165204428,
+              "informative": true
+            },
+            "accuracy": {
+              "floor": 0.14314274290283888,
+              "reference": 0.8642542982806877,
+              "peaks": [
+                0.8626549380247901,
+                0.8642542982806877,
+                0.867453018792483
+              ],
+              "value": 0.7921431427429028,
+              "informative": true
+            }
+          }
+        },
+        {
+          "setting": "P2",
+          "seed": 151,
+          "method": "ordinary-cadence",
+          "config": {
+            "dataset": "pathmnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S2",
+            "scale": 1,
+            "seed": 151,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "fixed",
+              "lr": 0.003,
+              "decay": 0.01
+            },
+            "monitor": "ordinary",
+            "target": null
+          },
+          "id": "6f6e6040d2e135c036f4",
+          "targets": {
+            "balanced": {
+              "floor": 0.1111111111111111,
+              "reference": 0.8635001171214794,
+              "peaks": [
+                0.8635001171214794,
+                0.8616365076572357,
+                0.8649181104899383
+              ],
+              "value": 0.7882612165204428,
+              "informative": true
+            },
+            "accuracy": {
+              "floor": 0.14314274290283888,
+              "reference": 0.8642542982806877,
+              "peaks": [
+                0.8626549380247901,
+                0.8642542982806877,
+                0.867453018792483
+              ],
+              "value": 0.7921431427429028,
+              "informative": true
+            }
+          }
+        },
+        {
+          "setting": "D4",
+          "seed": 151,
+          "method": "reference",
+          "config": {
+            "dataset": "dermamnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S4",
+            "scale": 4,
+            "seed": 151,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "daar",
+              "lr": 0.001,
+              "decay": 0.01,
+              "gain": 5
+            },
+            "monitor": "common",
+            "target": 0.40424922766309324
+          },
+          "id": "42a188b1a77b9b049053",
+          "targets": {
+            "balanced": {
+              "floor": 0.14285714285714285,
+              "reference": 0.43329279264153214,
+              "peaks": [
+                0.4003022537686403,
+                0.4492660700643894,
+                0.43329279264153214
+              ],
+              "value": 0.40424922766309324,
+              "informative": true
+            },
+            "accuracy": {
+              "floor": 0.6693227091633466,
+              "reference": 0.7191235059760956,
+              "peaks": [
+                0.6992031872509961,
+                0.7191235059760956,
+                0.7370517928286853
+              ],
+              "value": 0.7141434262948207,
+              "informative": false
+            }
+          }
+        },
+        {
+          "setting": "D4",
+          "seed": 151,
+          "method": "conventional",
+          "config": {
+            "dataset": "dermamnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S4",
+            "scale": 4,
+            "seed": 151,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "cosine",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "bb62a254192be008e255",
+          "targets": {
+            "balanced": {
+              "floor": 0.14285714285714285,
+              "reference": 0.43329279264153214,
+              "peaks": [
+                0.4003022537686403,
+                0.4492660700643894,
+                0.43329279264153214
+              ],
+              "value": 0.40424922766309324,
+              "informative": true
+            },
+            "accuracy": {
+              "floor": 0.6693227091633466,
+              "reference": 0.7191235059760956,
+              "peaks": [
+                0.6992031872509961,
+                0.7191235059760956,
+                0.7370517928286853
+              ],
+              "value": 0.7141434262948207,
+              "informative": false
+            }
+          }
+        },
+        {
+          "setting": "D4",
+          "seed": 151,
+          "method": "ordinary-cadence",
+          "config": {
+            "dataset": "dermamnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S4",
+            "scale": 4,
+            "seed": 151,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "cosine",
+              "lr": 0.001,
+              "decay": 0.01
+            },
+            "monitor": "ordinary",
+            "target": null
+          },
+          "id": "30a38f1a34d04fe98327",
+          "targets": {
+            "balanced": {
+              "floor": 0.14285714285714285,
+              "reference": 0.43329279264153214,
+              "peaks": [
+                0.4003022537686403,
+                0.4492660700643894,
+                0.43329279264153214
+              ],
+              "value": 0.40424922766309324,
+              "informative": true
+            },
+            "accuracy": {
+              "floor": 0.6693227091633466,
+              "reference": 0.7191235059760956,
+              "peaks": [
+                0.6992031872509961,
+                0.7191235059760956,
+                0.7370517928286853
+              ],
+              "value": 0.7141434262948207,
+              "informative": false
+            }
+          }
+        },
+        {
+          "setting": "D1",
+          "seed": 151,
+          "method": "reference",
+          "config": {
+            "dataset": "dermamnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S1",
+            "scale": 1,
+            "seed": 151,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "daar",
+              "lr": 0.001,
+              "decay": 0.01,
+              "gain": 5
+            },
+            "monitor": "common",
+            "target": 0.5041481522679001
+          },
+          "id": "9e0fd987d822438bc60a",
+          "targets": {
+            "balanced": {
+              "floor": 0.14285714285714285,
+              "reference": 0.5442915977579843,
+              "peaks": [
+                0.5350509784333314,
+                0.5442915977579843,
+                0.570310991529479
+              ],
+              "value": 0.5041481522679001,
+              "informative": true
+            },
+            "accuracy": {
+              "floor": 0.6693227091633466,
+              "reference": 0.7948207171314741,
+              "peaks": [
+                0.7888446215139442,
+                0.8007968127490039,
+                0.7948207171314741
+              ],
+              "value": 0.7822709163346613,
+              "informative": true
+            }
+          }
+        },
+        {
+          "setting": "D1",
+          "seed": 151,
+          "method": "conventional",
+          "config": {
+            "dataset": "dermamnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S1",
+            "scale": 1,
+            "seed": 151,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "grokfast",
+              "lr": 0.001,
+              "decay": 0.01,
+              "alpha": 0.98,
+              "gain": 2
+            },
+            "monitor": "common",
+            "target": null
+          },
+          "id": "98769e939a0eb476d530",
+          "targets": {
+            "balanced": {
+              "floor": 0.14285714285714285,
+              "reference": 0.5442915977579843,
+              "peaks": [
+                0.5350509784333314,
+                0.5442915977579843,
+                0.570310991529479
+              ],
+              "value": 0.5041481522679001,
+              "informative": true
+            },
+            "accuracy": {
+              "floor": 0.6693227091633466,
+              "reference": 0.7948207171314741,
+              "peaks": [
+                0.7888446215139442,
+                0.8007968127490039,
+                0.7948207171314741
+              ],
+              "value": 0.7822709163346613,
+              "informative": true
+            }
+          }
+        },
+        {
+          "setting": "D1",
+          "seed": 151,
+          "method": "ordinary-cadence",
+          "config": {
+            "dataset": "dermamnist",
+            "size": 64,
+            "arch": "cnn",
+            "scenario": "S1",
+            "scale": 1,
+            "seed": 151,
+            "device": "mps",
+            "augmentation": "none",
+            "batch": 128,
+            "eval_batch": 128,
+            "every": 100,
+            "budget": 5000,
+            "policy": {
+              "family": "grokfast",
+              "lr": 0.001,
+              "decay": 0.01,
+              "alpha": 0.98,
+              "gain": 2
+            },
+            "monitor": "ordinary",
+            "target": null
+          },
+          "id": "b27317c43711dbc509fb",
+          "targets": {
+            "balanced": {
+              "floor": 0.14285714285714285,
+              "reference": 0.5442915977579843,
+              "peaks": [
+                0.5350509784333314,
+                0.5442915977579843,
+                0.570310991529479
+              ],
+              "value": 0.5041481522679001,
+              "informative": true
+            },
+            "accuracy": {
+              "floor": 0.6693227091633466,
+              "reference": 0.7948207171314741,
+              "peaks": [
+                0.7888446215139442,
+                0.8007968127490039,
+                0.7948207171314741
+              ],
+              "value": 0.7822709163346613,
+              "informative": true
+            }
+          }
+        }
+      ]
+    }
+  }
+}

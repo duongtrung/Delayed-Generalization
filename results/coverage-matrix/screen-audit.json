@@ -1,0 +1,10 @@
+{
+  "stage": "screen",
+  "manifest_sha256": "7f45c235a24b9571cecf088ee586584bdade54f8a75b2b0dd04ec8cc090bc699",
+  "physical": 189,
+  "logical": 189,
+  "observations": 3969,
+  "paired_seed_settings": 9,
+  "steps": 378000,
+  "summed_active_seconds": 18396.44147937256
+}

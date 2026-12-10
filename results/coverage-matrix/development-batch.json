@@ -1,0 +1,9 @@
+{
+  "ended": "2026-12-09T08:42:40.824476+00:00",
+  "workers": 8,
+  "logical": 216,
+  "physical": 216,
+  "queue_seconds": 181.07810891699046,
+  "missing": [],
+  "failed_attempts": 0
+}

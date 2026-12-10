@@ -1,0 +1,10 @@
+{
+  "stage": "timing",
+  "manifest_sha256": "9c687e87bf90f3c61ce4e89505266dc0703ccb38bb7b8157f3924a47e0cfa4d3",
+  "physical": 9,
+  "logical": 9,
+  "observations": 459,
+  "paired_seed_settings": 3,
+  "steps": 45000,
+  "summed_active_seconds": 1036.5503513340373
+}

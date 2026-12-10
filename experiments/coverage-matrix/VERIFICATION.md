@@ -1,0 +1,3 @@
+# December 9 verification sample
+
+Recompute external scoring confusion matrices on native Metal and CPU for fresh seed 101 in each of the nine transfer configurations. Include default AdamW, tuned fixed AdamW and the frozen controller. Replay the third reading of the first qualifying target streak and the final checkpoint. Shared configurations can use one replay. Inspect differences in integer counts and their effect on balanced accuracy. Additionally verify every recorded primary endpoint on all seeds using their complete confusion grids, and verify paired splits, initialization, sampler and augmentation stream hashes.

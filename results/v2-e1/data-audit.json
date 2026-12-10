@@ -1,0 +1,427 @@
+{
+  "dermamnist": {
+    "subsets": {
+      "11": {
+        "hashes": {
+          "train": "b43e158199b2d003202c10128ccf6d01c1bc81846838411e3a37054aaf8645c0",
+          "probe": "b43e158199b2d003202c10128ccf6d01c1bc81846838411e3a37054aaf8645c0",
+          "control": "9ccdff97690a5a62ca7e3c4bdcb5f41231ba6b6c6ff4e6dff007ae6311ebdd15",
+          "score": "672e321a9a15789479ad2ae2f7f585cb61f84a9cef527d2c1eb0ce495a631457"
+        },
+        "supports": {
+          "train": [
+            33,
+            51,
+            110,
+            11,
+            111,
+            670,
+            14
+          ],
+          "probe": [
+            33,
+            51,
+            110,
+            11,
+            111,
+            670,
+            14
+          ],
+          "control": [
+            16,
+            26,
+            55,
+            6,
+            56,
+            335,
+            7
+          ],
+          "score": [
+            17,
+            26,
+            55,
+            6,
+            55,
+            336,
+            7
+          ]
+        },
+        "groups": {
+          "train": 965,
+          "probe": 965,
+          "control": 485,
+          "score": 485
+        },
+        "shared_control_score_groups": 0,
+        "shared_train_control_groups": 34,
+        "shared_train_score_groups": 33,
+        "group_unit": "lesion"
+      },
+      "22": {
+        "hashes": {
+          "train": "75d8c4d245e2425dd1d3f46d47f02d4cb81725fbde5ccb80ffffc438d2188b2f",
+          "probe": "75d8c4d245e2425dd1d3f46d47f02d4cb81725fbde5ccb80ffffc438d2188b2f",
+          "control": "9ccdff97690a5a62ca7e3c4bdcb5f41231ba6b6c6ff4e6dff007ae6311ebdd15",
+          "score": "672e321a9a15789479ad2ae2f7f585cb61f84a9cef527d2c1eb0ce495a631457"
+        },
+        "supports": {
+          "train": [
+            33,
+            51,
+            110,
+            11,
+            111,
+            670,
+            14
+          ],
+          "probe": [
+            33,
+            51,
+            110,
+            11,
+            111,
+            670,
+            14
+          ],
+          "control": [
+            16,
+            26,
+            55,
+            6,
+            56,
+            335,
+            7
+          ],
+          "score": [
+            17,
+            26,
+            55,
+            6,
+            55,
+            336,
+            7
+          ]
+        },
+        "groups": {
+          "train": 976,
+          "probe": 976,
+          "control": 485,
+          "score": 485
+        },
+        "shared_control_score_groups": 0,
+        "shared_train_control_groups": 30,
+        "shared_train_score_groups": 19,
+        "group_unit": "lesion"
+      },
+      "33": {
+        "hashes": {
+          "train": "e2c672093f27307da0db335e2fa7cf330d60abb14cf9e6ce8a547ff2f4c9b6e0",
+          "probe": "e2c672093f27307da0db335e2fa7cf330d60abb14cf9e6ce8a547ff2f4c9b6e0",
+          "control": "9ccdff97690a5a62ca7e3c4bdcb5f41231ba6b6c6ff4e6dff007ae6311ebdd15",
+          "score": "672e321a9a15789479ad2ae2f7f585cb61f84a9cef527d2c1eb0ce495a631457"
+        },
+        "supports": {
+          "train": [
+            33,
+            51,
+            110,
+            11,
+            111,
+            670,
+            14
+          ],
+          "probe": [
+            33,
+            51,
+            110,
+            11,
+            111,
+            670,
+            14
+          ],
+          "control": [
+            16,
+            26,
+            55,
+            6,
+            56,
+            335,
+            7
+          ],
+          "score": [
+            17,
+            26,
+            55,
+            6,
+            55,
+            336,
+            7
+          ]
+        },
+        "groups": {
+          "train": 976,
+          "probe": 976,
+          "control": 485,
+          "score": 485
+        },
+        "shared_control_score_groups": 0,
+        "shared_train_control_groups": 25,
+        "shared_train_score_groups": 28,
+        "group_unit": "lesion"
+      }
+    },
+    "release": {
+      "archive_md5": "b70a2f5635c6199aeaa28c31d7202e1f",
+      "arrays_sha256": {
+        "train_images.npy": "7df4c5fb17d7f721d4b28e9b04f89c87f1b7767cea7a464af311f9bcc43d7c95",
+        "train_labels.npy": "38c27847724319a1d5f22c1f27a1de4604e834324ef44ccd139a64eedc6593e4",
+        "val_images.npy": "6d1f8c1fe050711af4a680468a2f0c952bf1d12c014883c5f2f5d542b30a5cf1",
+        "val_labels.npy": "2362fef7da610119c0e1a299abbdb3269991d15be4512243f328a030a2d1948d"
+      }
+    },
+    "input_dtype": "uint8",
+    "native_train_shape": [
+      7007,
+      64,
+      64,
+      3
+    ],
+    "full_train_groups_overlapping_val": 332,
+    "source_index_sha256": "0c9b1719bf04fa9ad3cdee2a852067a8b848795624e88ea794df40fd13c099f0",
+    "scoring_one_correct_percentage_points": [
+      0.8403361344537815,
+      0.5494505494505495,
+      0.2597402597402597,
+      2.380952380952381,
+      0.2597402597402597,
+      0.04251700680272109,
+      2.0408163265306123
+    ]
+  },
+  "pathmnist": {
+    "subsets": {
+      "11": {
+        "hashes": {
+          "train": "19ae7e89e70ab3169827f3347ecdc6020f13dab8ceeff378cee703daec0470b8",
+          "probe": "19ae7e89e70ab3169827f3347ecdc6020f13dab8ceeff378cee703daec0470b8",
+          "control": "bcac60d230f6ae37eee033a3c353a317de9ed49ad4dca48b2924ad3b82b3508a",
+          "score": "c0fa221f926e524d67e37f27d8c060c21bd5eb443c09b393d45cef8a1aa5a7b3"
+        },
+        "supports": {
+          "train": [
+            104,
+            106,
+            115,
+            116,
+            89,
+            135,
+            88,
+            104,
+            143
+          ],
+          "probe": [
+            104,
+            106,
+            115,
+            116,
+            89,
+            135,
+            88,
+            104,
+            143
+          ],
+          "control": [
+            521,
+            528,
+            576,
+            578,
+            445,
+            677,
+            439,
+            522,
+            716
+          ],
+          "score": [
+            520,
+            529,
+            576,
+            578,
+            445,
+            677,
+            438,
+            523,
+            716
+          ]
+        },
+        "groups": {
+          "train": 1000,
+          "probe": 1000,
+          "control": 5002,
+          "score": 5002
+        },
+        "shared_control_score_groups": 0,
+        "shared_train_control_groups": 0,
+        "shared_train_score_groups": 0,
+        "group_unit": "image (patient/slide ID unavailable)"
+      },
+      "22": {
+        "hashes": {
+          "train": "c87f1eecbbec9dc2faaea3412c162cc2b1951a6c749a47b3d7cfcb45110b1ac2",
+          "probe": "c87f1eecbbec9dc2faaea3412c162cc2b1951a6c749a47b3d7cfcb45110b1ac2",
+          "control": "bcac60d230f6ae37eee033a3c353a317de9ed49ad4dca48b2924ad3b82b3508a",
+          "score": "c0fa221f926e524d67e37f27d8c060c21bd5eb443c09b393d45cef8a1aa5a7b3"
+        },
+        "supports": {
+          "train": [
+            104,
+            106,
+            115,
+            116,
+            89,
+            135,
+            88,
+            104,
+            143
+          ],
+          "probe": [
+            104,
+            106,
+            115,
+            116,
+            89,
+            135,
+            88,
+            104,
+            143
+          ],
+          "control": [
+            521,
+            528,
+            576,
+            578,
+            445,
+            677,
+            439,
+            522,
+            716
+          ],
+          "score": [
+            520,
+            529,
+            576,
+            578,
+            445,
+            677,
+            438,
+            523,
+            716
+          ]
+        },
+        "groups": {
+          "train": 1000,
+          "probe": 1000,
+          "control": 5002,
+          "score": 5002
+        },
+        "shared_control_score_groups": 0,
+        "shared_train_control_groups": 0,
+        "shared_train_score_groups": 0,
+        "group_unit": "image (patient/slide ID unavailable)"
+      },
+      "33": {
+        "hashes": {
+          "train": "8afab12a010657bfc2b03c4113cede702a2500ccf9d4bfc314fd969a3031bfd4",
+          "probe": "8afab12a010657bfc2b03c4113cede702a2500ccf9d4bfc314fd969a3031bfd4",
+          "control": "bcac60d230f6ae37eee033a3c353a317de9ed49ad4dca48b2924ad3b82b3508a",
+          "score": "c0fa221f926e524d67e37f27d8c060c21bd5eb443c09b393d45cef8a1aa5a7b3"
+        },
+        "supports": {
+          "train": [
+            104,
+            106,
+            115,
+            116,
+            89,
+            135,
+            88,
+            104,
+            143
+          ],
+          "probe": [
+            104,
+            106,
+            115,
+            116,
+            89,
+            135,
+            88,
+            104,
+            143
+          ],
+          "control": [
+            521,
+            528,
+            576,
+            578,
+            445,
+            677,
+            439,
+            522,
+            716
+          ],
+          "score": [
+            520,
+            529,
+            576,
+            578,
+            445,
+            677,
+            438,
+            523,
+            716
+          ]
+        },
+        "groups": {
+          "train": 1000,
+          "probe": 1000,
+          "control": 5002,
+          "score": 5002
+        },
+        "shared_control_score_groups": 0,
+        "shared_train_control_groups": 0,
+        "shared_train_score_groups": 0,
+        "group_unit": "image (patient/slide ID unavailable)"
+      }
+    },
+    "release": {
+      "archive_md5": "55aa9c1e0525abe5a6b9d8343a507616",
+      "arrays_sha256": {
+        "train_images.npy": "9a723e7a5e37711381af9f19ec6a6e05f49a623508dc26352d7b28179f8c9d23",
+        "train_labels.npy": "db964869cdd9e8c39a42a138ed44cbab7f351f40e0941f52345f4d81e49b238c",
+        "val_images.npy": "86346b900aef890b677ef6e98c04cc25521486cc8d5266ba9241e81284b57d19",
+        "val_labels.npy": "87752402112a22b04f5da2a2350a4c4fa5787ac977cacfa646132aa67b10b6fd"
+      }
+    },
+    "input_dtype": "uint8",
+    "native_train_shape": [
+      89996,
+      64,
+      64,
+      3
+    ],
+    "full_train_groups_overlapping_val": 0,
+    "source_index_sha256": "ba6f166b2deae125086ecb7ff84223daa90bf35a7c95053be4f030be1a4ac0bb",
+    "scoring_one_correct_percentage_points": [
+      0.021367521367521368,
+      0.021003990758244065,
+      0.019290123456790122,
+      0.019223375624759707,
+      0.024968789013732832,
+      0.016412276382734285,
+      0.025367833587011668,
+      0.021244954323348206,
+      0.015518311607697082
+    ]
+  },
+  "lesion_mapping_sha256": "c27194d338986463966e1694d5b49fda933222368f04b316c702ac2e8a0d4f5c"
+}

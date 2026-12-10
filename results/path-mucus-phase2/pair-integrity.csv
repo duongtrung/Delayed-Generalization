@@ -1,0 +1,13 @@
+dataset,seed,standard_id,enlarged_id,both_completed,identical_indices,paired_initial_state,identical_final_sampler,enlarged_minus_standard_restricted_steps,enlarged_minus_standard_target_confirm,enlarged_minus_standard_target_confirm_seconds,enlarged_minus_standard_signed_delay,enlarged_minus_standard_final_score_balanced,enlarged_minus_standard_final_score_raw
+pathmnist,311,pathmnist-S2-seed311-1ed1464616,pathmnist-S4-seed311-cb3d101f7e,True,True,True,True,200,200,1.9563272489467636,200,0.002723976877127998,0.0021991203518593183
+pathmnist,312,pathmnist-S2-seed312-d6428c641a,pathmnist-S4-seed312-82c5ce5b3c,True,True,True,True,0,0,-2.169369540992193,200,-0.008182254250814092,-0.007197121151539365
+pathmnist,313,pathmnist-S2-seed313-7f3d3a5a1d,pathmnist-S4-seed313-d8b4e06baa,True,True,True,True,1600,1600,53.20653195795603,1600,-0.006978129828497437,-0.007596961215513787
+pathmnist,314,pathmnist-S2-seed314-24a676b7a1,pathmnist-S4-seed314-5e9060e9c4,True,True,True,True,-300,-300,-8.564705958007835,-300,0.0025085446077771634,0.0019992003198719965
+pathmnist,315,pathmnist-S2-seed315-06b1297ef1,pathmnist-S4-seed315-23d3fcb663,True,True,True,True,-200,-200,-1.8433087511220947,-100,0.0026630207171908227,0.004398240703718526
+pathmnist,316,pathmnist-S2-seed316-310021dfbc,pathmnist-S4-seed316-d71c9a6b85,True,True,True,True,-100,-100,-8.212608293048106,500,-0.0012115223566541156,0.00019992003198721076
+pathmnist,317,pathmnist-S2-seed317-1612a5c9cb,pathmnist-S4-seed317-e3bd5bb2ff,True,True,True,True,-1200,-1200,-19.2971011250047,-900,-1.4191872290236773e-05,0.0003998400639744215
+pathmnist,318,pathmnist-S2-seed318-c4d6716434,pathmnist-S4-seed318-7ae85a24a5,True,True,True,True,-400,-400,-21.58328333403915,-100,-0.01603691727603862,-0.019192323070771677
+pathmnist,319,pathmnist-S2-seed319-dd37d08294,pathmnist-S4-seed319-d7f5b2ccf0,True,True,True,True,-300,-300,7.848718000110239,-300,-0.009353440521070344,-0.00839664134346263
+pathmnist,320,pathmnist-S2-seed320-092cf84d15,pathmnist-S4-seed320-1cab66d8e2,True,True,True,True,-400,-400,-3.686719833058305,100,-0.06360473714347259,-0.061575369852059136
+pathmnist,321,pathmnist-S2-seed321-a476b9a59d,pathmnist-S4-seed321-0d6971cb60,True,True,True,True,500,500,8.663567917072214,700,-0.013610944050013618,-0.013194722111155577
+pathmnist,322,pathmnist-S2-seed322-da4c567015,pathmnist-S4-seed322-2fb11e317c,True,True,True,True,-500,-500,-5.416357000009157,-100,0.005240844973800285,0.004998000799680158

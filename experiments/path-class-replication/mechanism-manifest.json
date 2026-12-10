@@ -1,0 +1,352 @@
+{
+  "created_utc": "2026-12-08T21:36:33.527779+00:00",
+  "specification": {
+    "registration_sha256": "c163eba7339b8dc1f11594641256cd6ac0b56a3cc3a2905d99177ff216b1edd1",
+    "decision_sha256": "ca5c56565250f1431ca4d22ae16a2485dfadb80be582dc287130b9c3962da908",
+    "training_sha256": "04a1eb2de415e520fd477d6a1a3ebe1cb1742c507a9148c3f76369d75fff7508",
+    "implementation_sha256": "7e82346200b821e8d6e2c4d5bda12c0804e2f42a17cedc114319e39f1fce9291",
+    "eligible_classes": [
+      "MUC",
+      "NORM"
+    ],
+    "multipliers": [
+      1,
+      2,
+      5
+    ],
+    "assigned": [
+      {
+        "run_id": "pathmnist-S2-seed11-59a9f6be97",
+        "seed": 11,
+        "scale": 1,
+        "class_name": "MUC",
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S2-seed11-59a9f6be97",
+        "seed": 11,
+        "scale": 1,
+        "class_name": "NORM",
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S4-seed11-afed905466",
+        "seed": 11,
+        "scale": 4,
+        "class_name": "MUC",
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S4-seed11-afed905466",
+        "seed": 11,
+        "scale": 4,
+        "class_name": "NORM",
+        "fork_step": 900,
+        "source_id": "pathmnist-S4-seed11-afed905466-u0900"
+      },
+      {
+        "run_id": "pathmnist-S4-seed22-cfd30b4637",
+        "seed": 22,
+        "scale": 4,
+        "class_name": "MUC",
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S4-seed22-cfd30b4637",
+        "seed": 22,
+        "scale": 4,
+        "class_name": "NORM",
+        "fork_step": 400,
+        "source_id": "pathmnist-S4-seed22-cfd30b4637-u0400"
+      },
+      {
+        "run_id": "pathmnist-S2-seed22-541ca64aa7",
+        "seed": 22,
+        "scale": 1,
+        "class_name": "MUC",
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S2-seed22-541ca64aa7",
+        "seed": 22,
+        "scale": 1,
+        "class_name": "NORM",
+        "fork_step": 900,
+        "source_id": "pathmnist-S2-seed22-541ca64aa7-u0900"
+      },
+      {
+        "run_id": "pathmnist-S2-seed33-2a4de733c2",
+        "seed": 33,
+        "scale": 1,
+        "class_name": "MUC",
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S2-seed33-2a4de733c2",
+        "seed": 33,
+        "scale": 1,
+        "class_name": "NORM",
+        "fork_step": 800,
+        "source_id": "pathmnist-S2-seed33-2a4de733c2-u0800"
+      },
+      {
+        "run_id": "pathmnist-S4-seed33-5483018070",
+        "seed": 33,
+        "scale": 4,
+        "class_name": "MUC",
+        "fork_step": 600,
+        "source_id": "pathmnist-S4-seed33-5483018070-u0600"
+      },
+      {
+        "run_id": "pathmnist-S4-seed33-5483018070",
+        "seed": 33,
+        "scale": 4,
+        "class_name": "NORM",
+        "fork_step": 500,
+        "source_id": "pathmnist-S4-seed33-5483018070-u0500"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "pathmnist-S4-seed11-afed905466-u0900",
+        "cell": {
+          "run_id": "pathmnist-S4-seed11-afed905466",
+          "batch_group": "scarce",
+          "config_sha256": "afed905466baae88c7e9e93f86f1b99406a823be0a4b673d49960b7dcce4a923",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E1 development",
+            "dataset": "pathmnist",
+            "scenario": "S4",
+            "seed": 11,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 4,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "directory": "runs/v2-e1/pathmnist-S4-seed11-afed905466"
+        },
+        "start": 900,
+        "end": 2900,
+        "pulse_updates": 500,
+        "checkpoint": "runs/v2-e1/pathmnist-S4-seed11-afed905466/checkpoints/000900.pt",
+        "checkpoint_sha256": "fd0941bf9f71a08dfc4928ad51277eb29d07a594b31c8081aba7925cd68cb539",
+        "classes": [
+          "NORM"
+        ]
+      },
+      {
+        "source_id": "pathmnist-S4-seed22-cfd30b4637-u0400",
+        "cell": {
+          "run_id": "pathmnist-S4-seed22-cfd30b4637",
+          "batch_group": "scarce",
+          "config_sha256": "cfd30b463772d3bbb1524110eaf4e37d04a420652bfbfef5e2d328fb4dc3782d",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E1 development",
+            "dataset": "pathmnist",
+            "scenario": "S4",
+            "seed": 22,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 4,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "directory": "runs/v2-e1/pathmnist-S4-seed22-cfd30b4637"
+        },
+        "start": 400,
+        "end": 2400,
+        "pulse_updates": 500,
+        "checkpoint": "runs/v2-e1/pathmnist-S4-seed22-cfd30b4637/checkpoints/000400.pt",
+        "checkpoint_sha256": "d5155e1e1050115951d4cdf3632741b9e2f1a198a0cbb248cd44494d7ebc04a8",
+        "classes": [
+          "NORM"
+        ]
+      },
+      {
+        "source_id": "pathmnist-S2-seed22-541ca64aa7-u0900",
+        "cell": {
+          "run_id": "pathmnist-S2-seed22-541ca64aa7",
+          "batch_group": "scarce",
+          "config_sha256": "541ca64aa78842eec69da0f6fb10ee7c9a089f92d6c2422e6d45de08999f72ec",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E1 development",
+            "dataset": "pathmnist",
+            "scenario": "S2",
+            "seed": 22,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 1,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "directory": "runs/v2-e1/pathmnist-S2-seed22-541ca64aa7"
+        },
+        "start": 900,
+        "end": 2900,
+        "pulse_updates": 500,
+        "checkpoint": "runs/v2-e1/pathmnist-S2-seed22-541ca64aa7/checkpoints/000900.pt",
+        "checkpoint_sha256": "08eac9e79638d75fb230eb24c159909cf21fa8786f9a51e3cb1143ddb7e990e2",
+        "classes": [
+          "NORM"
+        ]
+      },
+      {
+        "source_id": "pathmnist-S2-seed33-2a4de733c2-u0800",
+        "cell": {
+          "run_id": "pathmnist-S2-seed33-2a4de733c2",
+          "batch_group": "scarce",
+          "config_sha256": "2a4de733c2ec11626cf2dd24ae6de536c93644fb086551a3047dfdb2fd29ff51",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E1 development",
+            "dataset": "pathmnist",
+            "scenario": "S2",
+            "seed": 33,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 1,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "directory": "runs/v2-e1/pathmnist-S2-seed33-2a4de733c2"
+        },
+        "start": 800,
+        "end": 2800,
+        "pulse_updates": 500,
+        "checkpoint": "runs/v2-e1/pathmnist-S2-seed33-2a4de733c2/checkpoints/000800.pt",
+        "checkpoint_sha256": "99638a8306963ac43f0249f8a4d35441056ea8b39c9a4a9f3a6950de1bb02e42",
+        "classes": [
+          "NORM"
+        ]
+      },
+      {
+        "source_id": "pathmnist-S4-seed33-5483018070-u0600",
+        "cell": {
+          "run_id": "pathmnist-S4-seed33-5483018070",
+          "batch_group": "scarce",
+          "config_sha256": "5483018070386febee018cea0737a90f04375b22f7d72ce419474a5419597287",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E1 development",
+            "dataset": "pathmnist",
+            "scenario": "S4",
+            "seed": 33,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 4,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "directory": "runs/v2-e1/pathmnist-S4-seed33-5483018070"
+        },
+        "start": 600,
+        "end": 2600,
+        "pulse_updates": 500,
+        "checkpoint": "runs/v2-e1/pathmnist-S4-seed33-5483018070/checkpoints/000600.pt",
+        "checkpoint_sha256": "1bbc563afc9ef4c3b6cfe562244db07d333eb74e34cbfd6de6df16e1c1fe5dae",
+        "classes": [
+          "MUC"
+        ]
+      },
+      {
+        "source_id": "pathmnist-S4-seed33-5483018070-u0500",
+        "cell": {
+          "run_id": "pathmnist-S4-seed33-5483018070",
+          "batch_group": "scarce",
+          "config_sha256": "5483018070386febee018cea0737a90f04375b22f7d72ce419474a5419597287",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E1 development",
+            "dataset": "pathmnist",
+            "scenario": "S4",
+            "seed": 33,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 4,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "directory": "runs/v2-e1/pathmnist-S4-seed33-5483018070"
+        },
+        "start": 500,
+        "end": 2500,
+        "pulse_updates": 500,
+        "checkpoint": "runs/v2-e1/pathmnist-S4-seed33-5483018070/checkpoints/000500.pt",
+        "checkpoint_sha256": "c64dfa8d718e4095be0714c71e9d2690ea96003ed71344ec6e698db44f74cb0c",
+        "classes": [
+          "NORM"
+        ]
+      }
+    ]
+  }
+}

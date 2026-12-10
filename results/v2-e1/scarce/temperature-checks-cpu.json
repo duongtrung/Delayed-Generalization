@@ -1,0 +1,674 @@
+[
+  {
+    "run_id": "dermamnist-S2-seed11-35e24c1ac8",
+    "step": 3000,
+    "temperature": 0.5,
+    "loss": 3.768338441848755,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed11-35e24c1ac8",
+    "step": 3000,
+    "temperature": 1.0,
+    "loss": 1.9748761653900146,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed11-35e24c1ac8",
+    "step": 3000,
+    "temperature": 2.0,
+    "loss": 1.15516996383667,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed11-35e24c1ac8",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 4.930691242218018,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed11-35e24c1ac8",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 2.533271312713623,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed11-35e24c1ac8",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 1.3981075286865234,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed11-72198a6d0e",
+    "step": 2100,
+    "temperature": 0.5,
+    "loss": 2.376864433288574,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed11-72198a6d0e",
+    "step": 2100,
+    "temperature": 1.0,
+    "loss": 1.3093500137329102,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed11-72198a6d0e",
+    "step": 2100,
+    "temperature": 2.0,
+    "loss": 0.8860839009284973,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed11-72198a6d0e",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 4.232694625854492,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed11-72198a6d0e",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 2.179643154144287,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed11-72198a6d0e",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 1.2211594581604004,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed11-59a9f6be97",
+    "step": 900,
+    "temperature": 0.5,
+    "loss": 0.7020730376243591,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed11-59a9f6be97",
+    "step": 900,
+    "temperature": 1.0,
+    "loss": 0.5100153088569641,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed11-59a9f6be97",
+    "step": 900,
+    "temperature": 2.0,
+    "loss": 0.5873410701751709,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed11-59a9f6be97",
+    "step": 2200,
+    "temperature": 0.5,
+    "loss": 0.9697809219360352,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed11-59a9f6be97",
+    "step": 2200,
+    "temperature": 1.0,
+    "loss": 0.5522584319114685,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed11-59a9f6be97",
+    "step": 2200,
+    "temperature": 2.0,
+    "loss": 0.42996102571487427,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed11-59a9f6be97",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 1.488356590270996,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed11-59a9f6be97",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 0.7816659212112427,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed11-59a9f6be97",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 0.4714590311050415,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed11-afed905466",
+    "step": 900,
+    "temperature": 0.5,
+    "loss": 0.7256019711494446,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed11-afed905466",
+    "step": 900,
+    "temperature": 1.0,
+    "loss": 0.5100098252296448,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed11-afed905466",
+    "step": 900,
+    "temperature": 2.0,
+    "loss": 0.5763586759567261,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed11-afed905466",
+    "step": 1400,
+    "temperature": 0.5,
+    "loss": 0.7010588049888611,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed11-afed905466",
+    "step": 1400,
+    "temperature": 1.0,
+    "loss": 0.45838460326194763,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed11-afed905466",
+    "step": 1400,
+    "temperature": 2.0,
+    "loss": 0.47337475419044495,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed11-afed905466",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 0.8996765613555908,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed11-afed905466",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 0.5061545372009277,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed11-afed905466",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 0.38148361444473267,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed22-cfd30b4637",
+    "step": 900,
+    "temperature": 0.5,
+    "loss": 0.7815775275230408,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed22-cfd30b4637",
+    "step": 900,
+    "temperature": 1.0,
+    "loss": 0.5271911025047302,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed22-cfd30b4637",
+    "step": 900,
+    "temperature": 2.0,
+    "loss": 0.5639181733131409,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed22-cfd30b4637",
+    "step": 1100,
+    "temperature": 0.5,
+    "loss": 0.8297033905982971,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed22-cfd30b4637",
+    "step": 1100,
+    "temperature": 1.0,
+    "loss": 0.5391078591346741,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed22-cfd30b4637",
+    "step": 1100,
+    "temperature": 2.0,
+    "loss": 0.545302152633667,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed22-cfd30b4637",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 1.0776358842849731,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed22-cfd30b4637",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 0.5941831469535828,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed22-cfd30b4637",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 0.4239097237586975,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed22-541ca64aa7",
+    "step": 800,
+    "temperature": 0.5,
+    "loss": 0.7830047607421875,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed22-541ca64aa7",
+    "step": 800,
+    "temperature": 1.0,
+    "loss": 0.5646324753761292,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed22-541ca64aa7",
+    "step": 800,
+    "temperature": 2.0,
+    "loss": 0.6301572322845459,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed22-541ca64aa7",
+    "step": 1900,
+    "temperature": 0.5,
+    "loss": 0.8840238451957703,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed22-541ca64aa7",
+    "step": 1900,
+    "temperature": 1.0,
+    "loss": 0.5232378244400024,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed22-541ca64aa7",
+    "step": 1900,
+    "temperature": 2.0,
+    "loss": 0.44173648953437805,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed22-541ca64aa7",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 1.3986897468566895,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed22-541ca64aa7",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 0.7395610213279724,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed22-541ca64aa7",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 0.45757806301116943,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed22-756dd8e4df",
+    "step": 1000,
+    "temperature": 0.5,
+    "loss": 1.4986423254013062,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed22-756dd8e4df",
+    "step": 1000,
+    "temperature": 1.0,
+    "loss": 0.9265806674957275,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed22-756dd8e4df",
+    "step": 1000,
+    "temperature": 2.0,
+    "loss": 0.7943544983863831,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed22-756dd8e4df",
+    "step": 2000,
+    "temperature": 0.5,
+    "loss": 2.4212207794189453,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed22-756dd8e4df",
+    "step": 2000,
+    "temperature": 1.0,
+    "loss": 1.3378983736038208,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed22-756dd8e4df",
+    "step": 2000,
+    "temperature": 2.0,
+    "loss": 0.9128746390342712,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed22-756dd8e4df",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 3.7111358642578125,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed22-756dd8e4df",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 1.9339089393615723,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed22-756dd8e4df",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 1.1176029443740845,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed22-5bc256f71d",
+    "step": 1000,
+    "temperature": 0.5,
+    "loss": 1.245142936706543,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed22-5bc256f71d",
+    "step": 1000,
+    "temperature": 1.0,
+    "loss": 0.8670712113380432,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed22-5bc256f71d",
+    "step": 1000,
+    "temperature": 2.0,
+    "loss": 0.8214985132217407,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed22-5bc256f71d",
+    "step": 3300,
+    "temperature": 0.5,
+    "loss": 3.8137624263763428,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed22-5bc256f71d",
+    "step": 3300,
+    "temperature": 1.0,
+    "loss": 1.9858311414718628,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed22-5bc256f71d",
+    "step": 3300,
+    "temperature": 2.0,
+    "loss": 1.147926688194275,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed22-5bc256f71d",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 5.371059894561768,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed22-5bc256f71d",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 2.7427000999450684,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed22-5bc256f71d",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 1.4887337684631348,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed33-c250c2eaa6",
+    "step": 1600,
+    "temperature": 0.5,
+    "loss": 1.7961177825927734,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed33-c250c2eaa6",
+    "step": 1600,
+    "temperature": 1.0,
+    "loss": 1.0558615922927856,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed33-c250c2eaa6",
+    "step": 1600,
+    "temperature": 2.0,
+    "loss": 0.8287073373794556,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed33-c250c2eaa6",
+    "step": 2600,
+    "temperature": 0.5,
+    "loss": 2.8121159076690674,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed33-c250c2eaa6",
+    "step": 2600,
+    "temperature": 1.0,
+    "loss": 1.500633716583252,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed33-c250c2eaa6",
+    "step": 2600,
+    "temperature": 2.0,
+    "loss": 0.9380412101745605,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed33-c250c2eaa6",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 4.548524379730225,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed33-c250c2eaa6",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 2.332427740097046,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S2-seed33-c250c2eaa6",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 1.282760739326477,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed33-dd92ea6516",
+    "step": 1900,
+    "temperature": 0.5,
+    "loss": 2.131093740463257,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed33-dd92ea6516",
+    "step": 1900,
+    "temperature": 1.0,
+    "loss": 1.1984474658966064,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed33-dd92ea6516",
+    "step": 1900,
+    "temperature": 2.0,
+    "loss": 0.8480745553970337,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed33-dd92ea6516",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 2.224489688873291,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed33-dd92ea6516",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 1.2345232963562012,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "dermamnist-S4-seed33-dd92ea6516",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 0.8536366820335388,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed33-2a4de733c2",
+    "step": 1000,
+    "temperature": 0.5,
+    "loss": 0.8124589323997498,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed33-2a4de733c2",
+    "step": 1000,
+    "temperature": 1.0,
+    "loss": 0.5622461438179016,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed33-2a4de733c2",
+    "step": 1000,
+    "temperature": 2.0,
+    "loss": 0.5959953665733337,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed33-2a4de733c2",
+    "step": 2600,
+    "temperature": 0.5,
+    "loss": 1.1443819999694824,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed33-2a4de733c2",
+    "step": 2600,
+    "temperature": 1.0,
+    "loss": 0.6428490281105042,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed33-2a4de733c2",
+    "step": 2600,
+    "temperature": 2.0,
+    "loss": 0.4790670573711395,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed33-2a4de733c2",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 1.481803297996521,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed33-2a4de733c2",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 0.7847484350204468,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S2-seed33-2a4de733c2",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 0.49078166484832764,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed33-5483018070",
+    "step": 1300,
+    "temperature": 0.5,
+    "loss": 1.0007976293563843,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed33-5483018070",
+    "step": 1300,
+    "temperature": 1.0,
+    "loss": 0.6391285061836243,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed33-5483018070",
+    "step": 1300,
+    "temperature": 2.0,
+    "loss": 0.6083559989929199,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed33-5483018070",
+    "step": 5000,
+    "temperature": 0.5,
+    "loss": 1.1505191326141357,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed33-5483018070",
+    "step": 5000,
+    "temperature": 1.0,
+    "loss": 0.6381275057792664,
+    "identical_predictions": true
+  },
+  {
+    "run_id": "pathmnist-S4-seed33-5483018070",
+    "step": 5000,
+    "temperature": 2.0,
+    "loss": 0.45945948362350464,
+    "identical_predictions": true
+  }
+]

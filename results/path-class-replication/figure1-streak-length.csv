@@ -1,0 +1,3 @@
+run_id,class_name,threshold,persistence,analysis,train_onset,train_confirm,score_onset,score_confirm,lag
+pathmnist-S2-seed214-759306c995,NORM,3/4,3,registered primary,600,800,1500,1700,900
+pathmnist-S2-seed214-759306c995,NORM,3/4,5,exploratory,600,1000,3000,3400,2400

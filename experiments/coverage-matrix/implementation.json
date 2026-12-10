@@ -1,0 +1,24 @@
+{
+  "registered_utc": "2026-12-09T08:17:47.832955+00:00",
+  "note": "Before comparator ranking and fresh selection, transfer or ablation runs",
+  "sources": {
+    "v2/matrix_train.py": "6c9f040b63fe069f228574f6b42df116dca6dde6a9d07efcdaf01f13531648bb",
+    "v2/matrix_data.py": "7228c5b582284f768bf6b44a3c39a211402e8702ccd2a1dc089a77e1fd941dcf",
+    "v2/matrix_oct.py": "e03a74d80b03b8be03adaec9efdcfedb265fad5c1bd0ff1521b025a78533f163",
+    "v2/matrix_design.py": "352d4959429171a51a1540782173f70ea72f3d40e25f03234bd6d702645ea281",
+    "v2/matrix_policy.py": "4455aa93ffe31d51b6ed500d370c1c06e141afc74dfb4ea4d84e08d59bec688a",
+    "v2/matrix_queue.py": "edf7c07a58d8e0d83d52281be8bf9310b0bf7748fb4ef86315f8f9c3bf9bc069",
+    "v2/matrix_selection.py": "6b0fb3c0d22c314b3ffea2195df5bfb27d72eabfb06cbd6dee688b1d0e2b7263",
+    "v2/matrix_hardware.py": "345a91604fcfbdab7c8ccdcb4b4c3d52de240096e65405728eddddc85562d5ad",
+    "v2/matrix_parallel.py": "85185f7d2eb5aaee4f9f05e8077ebc608b79abba26e583963a97bab88ced5bb0",
+    "v2/matrix_audit.py": "cdc9fd427d15f925e222f34ea53ade918408e76d5499b3879126cf7a4385ed2f",
+    "v2/matrix_statistics.py": "499d60c0e7a9b96594e45e23ac65ca56f298a3fbde135c1ab1a69f8a2e37fe95"
+  },
+  "designs": {
+    "TRANSFER_ADDENDUM.md": "c739883eb9ff152d6cb8f07f9909e5aca392ffdde0f71a2571453c99c7991abc",
+    "OCT_INPUT.md": "a2b01ed39e3262e61bf2f0ef166c7f9367ef5783061743d3503ca1e37cbbe0c0",
+    "POLICIES.md": "9e4c2282e92644a78f26d4fd44580ef0ff27cb1cad5ecfb5524d5e5b1593df5e",
+    "VERIFICATION.md": "e657b44e27763374dbc37386834ca9af5d01ab39b8c5f63d9067d5bc72f7763a",
+    "DESIGN.md": "b75e02578b609ee6bb3c9cbfb4b6cc3d5a6353845f3e9b962d866604ef36d791"
+  }
+}

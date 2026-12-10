@@ -1,0 +1,212 @@
+{
+  "created": "2026-12-09T08:35:30.755671+00:00",
+  "spec": {
+    "protocol_sha256": "9e4c2282e92644a78f26d4fd44580ef0ff27cb1cad5ecfb5524d5e5b1593df5e",
+    "payload": {
+      "P2": {
+        "winners": {
+          "fixed": {
+            "id": "lr-high",
+            "guarded": true
+          },
+          "active-schedule": {
+            "id": "pulse-1000x2",
+            "guarded": true
+          },
+          "grokfast": {
+            "id": "ema98x2",
+            "guarded": true
+          },
+          "norm-adaptive": {
+            "id": "gh-0.01",
+            "guarded": true
+          },
+          "reactive": {
+            "id": "loss2",
+            "guarded": true
+          },
+          "gap-only": {
+            "id": "gap5",
+            "guarded": true
+          },
+          "loss-only": {
+            "id": "loss2",
+            "guarded": true
+          },
+          "conventional": {
+            "id": "lr-high",
+            "guarded": true
+          }
+        },
+        "matched": {
+          "2": {
+            "family": "fixed",
+            "lr": 0.001,
+            "decay": 0.01
+          },
+          "5": {
+            "family": "fixed",
+            "lr": 0.001,
+            "decay": 0.01
+          }
+        }
+      },
+      "D4": {
+        "winners": {
+          "fixed": {
+            "id": "lr-high",
+            "guarded": true
+          },
+          "active-schedule": {
+            "id": "pulse-500x5",
+            "guarded": true
+          },
+          "grokfast": {
+            "id": "ema95x2",
+            "guarded": true
+          },
+          "norm-adaptive": {
+            "id": "gh-1.0",
+            "guarded": true
+          },
+          "reactive": {
+            "id": "loss5",
+            "guarded": true
+          },
+          "gap-only": {
+            "id": "gap2",
+            "guarded": true
+          },
+          "loss-only": {
+            "id": "loss5",
+            "guarded": true
+          },
+          "conventional": {
+            "id": "cosine",
+            "guarded": true
+          }
+        },
+        "matched": {
+          "2": {
+            "family": "schedule",
+            "lr": 0.001,
+            "decay": 0.01,
+            "onset": 2200,
+            "duration": 300,
+            "gain": 2.111110493819159
+          },
+          "5": {
+            "family": "schedule",
+            "lr": 0.001,
+            "decay": 0.01,
+            "onset": 2200,
+            "duration": 300,
+            "gain": 5.444434567685409
+          }
+        }
+      },
+      "D1": {
+        "winners": {
+          "fixed": {
+            "id": "lr-high",
+            "guarded": true
+          },
+          "active-schedule": {
+            "id": "pulse-1000x2",
+            "guarded": true
+          },
+          "grokfast": {
+            "id": "ema98x2",
+            "guarded": true
+          },
+          "norm-adaptive": {
+            "id": "gh-0.01",
+            "guarded": true
+          },
+          "reactive": {
+            "id": "gap2",
+            "guarded": true
+          },
+          "gap-only": {
+            "id": "gap2",
+            "guarded": true
+          },
+          "loss-only": {
+            "id": "loss2",
+            "guarded": true
+          },
+          "conventional": {
+            "id": "ema98x2",
+            "guarded": true
+          }
+        },
+        "matched": {
+          "2": {
+            "family": "fixed",
+            "lr": 0.001,
+            "decay": 0.01
+          },
+          "5": {
+            "family": "fixed",
+            "lr": 0.001,
+            "decay": 0.01
+          }
+        }
+      },
+      "pooled": {
+        "winners": {
+          "fixed": {
+            "id": "lr-high",
+            "guarded": true
+          },
+          "active-schedule": {
+            "id": "pulse-500x5",
+            "guarded": true
+          },
+          "grokfast": {
+            "id": "ema98x2",
+            "guarded": true
+          },
+          "norm-adaptive": {
+            "id": "gh-0.01",
+            "guarded": true
+          },
+          "reactive": {
+            "id": "loss5",
+            "guarded": true
+          },
+          "gap-only": {
+            "id": "gap2",
+            "guarded": true
+          },
+          "loss-only": {
+            "id": "loss5",
+            "guarded": true
+          },
+          "conventional": {
+            "id": "lr-high",
+            "guarded": true
+          }
+        },
+        "matched": {
+          "2": {
+            "family": "schedule",
+            "lr": 0.001,
+            "decay": 0.01,
+            "onset": 2200,
+            "duration": 100,
+            "gain": 2.111110493819159
+          },
+          "5": {
+            "family": "schedule",
+            "lr": 0.001,
+            "decay": 0.01,
+            "onset": 2200,
+            "duration": 100,
+            "gain": 5.444434567685409
+          }
+        }
+      }
+    }
+  }
+}

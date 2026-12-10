@@ -1,0 +1,46 @@
+{
+  "pathmnist.npz": {
+    "url": "https://zenodo.org/records/10519652/files/pathmnist.npz?download=1",
+    "md5": "a8b06965200029087d5bd730944a56c1"
+  },
+  "pathmnist_64.npz": {
+    "url": "https://zenodo.org/records/10519652/files/pathmnist_64.npz?download=1",
+    "md5": "55aa9c1e0525abe5a6b9d8343a507616"
+  },
+  "dermamnist.npz": {
+    "url": "https://zenodo.org/records/10519652/files/dermamnist.npz?download=1",
+    "md5": "0744692d530f8e62ec473284d019b0c7"
+  },
+  "dermamnist_64.npz": {
+    "url": "https://zenodo.org/records/10519652/files/dermamnist_64.npz?download=1",
+    "md5": "b70a2f5635c6199aeaa28c31d7202e1f"
+  },
+  "octmnist.npz": {
+    "url": "https://zenodo.org/records/10519652/files/octmnist.npz?download=1",
+    "md5": "c68d92d5b585d8d81f7112f81e2d0842"
+  },
+  "octmnist_64.npz": {
+    "url": "https://zenodo.org/records/10519652/files/octmnist_64.npz?download=1",
+    "md5": "e229e9440236b774d9f0dfef9d07bdaf"
+  },
+  "pneumoniamnist.npz": {
+    "url": "https://zenodo.org/records/10519652/files/pneumoniamnist.npz?download=1",
+    "md5": "28209eda62fecd6e6a2d98b1501bb15f"
+  },
+  "pneumoniamnist_64.npz": {
+    "url": "https://zenodo.org/records/10519652/files/pneumoniamnist_64.npz?download=1",
+    "md5": "8f4eceb4ccffa70c672198ea285246c6"
+  },
+  "dermamnist_split_info.csv": {
+    "url": "https://drive.usercontent.google.com/download?id=1wkjnh31egrJLVSUjTqHCoI3ysv2Ff_Pn&export=download&confirm=t",
+    "md5": "de620804ae7c2159c625a70351839fa9"
+  },
+  "pathmnist_split_info.csv": {
+    "url": "https://drive.usercontent.google.com/download?id=1uxZpSW3O02TIYVzNgKBsbN2nQb-ZrzZW&export=download&confirm=t",
+    "md5": "76fa12d34fd5b50cfa56310ae3f090a3"
+  },
+  "DermaMNIST-C.csv": {
+    "url": "https://zenodo.org/records/12739457/files/DermaMNIST-C.csv?download=1",
+    "md5": "1c54bc9f483e97a9d7dbbde076a45900"
+  }
+}

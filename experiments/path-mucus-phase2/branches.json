@@ -1,0 +1,631 @@
+{
+  "created_utc": "2026-12-09T05:34:08.234976+00:00",
+  "specification": {
+    "enrollment_sha256": "939a361d1e7f69d643569e458ac4423bc4b9ba3ea41675fe04668432247ceddc",
+    "assignments": [
+      {
+        "run_id": "pathmnist-S2-seed311-1ed1464616",
+        "seed": 311,
+        "scale": 1,
+        "alarm": 400,
+        "fork_step": 400,
+        "source_id": "pathmnist-S2-seed311-1ed1464616-u0400"
+      },
+      {
+        "run_id": "pathmnist-S4-seed311-cb3d101f7e",
+        "seed": 311,
+        "scale": 4,
+        "alarm": 400,
+        "fork_step": 400,
+        "source_id": "pathmnist-S4-seed311-cb3d101f7e-u0400"
+      },
+      {
+        "run_id": "pathmnist-S4-seed312-82c5ce5b3c",
+        "seed": 312,
+        "scale": 4,
+        "alarm": 500,
+        "fork_step": 500,
+        "source_id": "pathmnist-S4-seed312-82c5ce5b3c-u0500"
+      },
+      {
+        "run_id": "pathmnist-S2-seed312-d6428c641a",
+        "seed": 312,
+        "scale": 1,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S2-seed313-7f3d3a5a1d",
+        "seed": 313,
+        "scale": 1,
+        "alarm": 400,
+        "fork_step": 400,
+        "source_id": "pathmnist-S2-seed313-7f3d3a5a1d-u0400"
+      },
+      {
+        "run_id": "pathmnist-S4-seed313-d8b4e06baa",
+        "seed": 313,
+        "scale": 4,
+        "alarm": 500,
+        "fork_step": 500,
+        "source_id": "pathmnist-S4-seed313-d8b4e06baa-u0500"
+      },
+      {
+        "run_id": "pathmnist-S4-seed314-5e9060e9c4",
+        "seed": 314,
+        "scale": 4,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S2-seed314-24a676b7a1",
+        "seed": 314,
+        "scale": 1,
+        "alarm": 500,
+        "fork_step": 500,
+        "source_id": "pathmnist-S2-seed314-24a676b7a1-u0500"
+      },
+      {
+        "run_id": "pathmnist-S2-seed315-06b1297ef1",
+        "seed": 315,
+        "scale": 1,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S4-seed315-23d3fcb663",
+        "seed": 315,
+        "scale": 4,
+        "alarm": 500,
+        "fork_step": 500,
+        "source_id": "pathmnist-S4-seed315-23d3fcb663-u0500"
+      },
+      {
+        "run_id": "pathmnist-S4-seed316-d71c9a6b85",
+        "seed": 316,
+        "scale": 4,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S2-seed316-310021dfbc",
+        "seed": 316,
+        "scale": 1,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S2-seed317-1612a5c9cb",
+        "seed": 317,
+        "scale": 1,
+        "alarm": 1700,
+        "fork_step": 1700,
+        "source_id": "pathmnist-S2-seed317-1612a5c9cb-u1700"
+      },
+      {
+        "run_id": "pathmnist-S4-seed317-e3bd5bb2ff",
+        "seed": 317,
+        "scale": 4,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S4-seed318-7ae85a24a5",
+        "seed": 318,
+        "scale": 4,
+        "alarm": 500,
+        "fork_step": 500,
+        "source_id": "pathmnist-S4-seed318-7ae85a24a5-u0500"
+      },
+      {
+        "run_id": "pathmnist-S2-seed318-c4d6716434",
+        "seed": 318,
+        "scale": 1,
+        "alarm": 1000,
+        "fork_step": 1000,
+        "source_id": "pathmnist-S2-seed318-c4d6716434-u1000"
+      },
+      {
+        "run_id": "pathmnist-S2-seed319-dd37d08294",
+        "seed": 319,
+        "scale": 1,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S4-seed319-d7f5b2ccf0",
+        "seed": 319,
+        "scale": 4,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S4-seed320-1cab66d8e2",
+        "seed": 320,
+        "scale": 4,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S2-seed320-092cf84d15",
+        "seed": 320,
+        "scale": 1,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S2-seed321-a476b9a59d",
+        "seed": 321,
+        "scale": 1,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S4-seed321-0d6971cb60",
+        "seed": 321,
+        "scale": 4,
+        "alarm": 800,
+        "fork_step": 800,
+        "source_id": "pathmnist-S4-seed321-0d6971cb60-u0800"
+      },
+      {
+        "run_id": "pathmnist-S4-seed322-2fb11e317c",
+        "seed": 322,
+        "scale": 4,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      },
+      {
+        "run_id": "pathmnist-S2-seed322-da4c567015",
+        "seed": 322,
+        "scale": 1,
+        "alarm": null,
+        "fork_step": null,
+        "source_id": null
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "pathmnist-S2-seed311-1ed1464616-u0400",
+        "cell": {
+          "run_id": "pathmnist-S2-seed311-1ed1464616",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S2",
+            "seed": 311,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 1,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "1ed1464616a5fb6fae0e4eab7725138fa8a120c98099d524bc2ba60b2f3d569e",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed311-1ed1464616"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 400,
+        "end": 2400,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed311-1ed1464616/checkpoints/000400.pt",
+        "checkpoint_sha256": "645d4d74d5a788526e0f1d8b63a16f8f1958c9c62fdcccf32a0e06d0feeb379b"
+      },
+      {
+        "source_id": "pathmnist-S4-seed311-cb3d101f7e-u0400",
+        "cell": {
+          "run_id": "pathmnist-S4-seed311-cb3d101f7e",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S4",
+            "seed": 311,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 4,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "cb3d101f7eaea6d39f1348793a803832b85800253c7ca5a0272f519613c58031",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed311-cb3d101f7e"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 400,
+        "end": 2400,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed311-cb3d101f7e/checkpoints/000400.pt",
+        "checkpoint_sha256": "1ed81cd371700588d05988e21eb64bb8e6f701ee3cdfa2724895b4151e317662"
+      },
+      {
+        "source_id": "pathmnist-S4-seed312-82c5ce5b3c-u0500",
+        "cell": {
+          "run_id": "pathmnist-S4-seed312-82c5ce5b3c",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S4",
+            "seed": 312,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 4,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "82c5ce5b3ce92d37b0ec4235d56afb88fe3305afbc28d5bd1936f608dec776fc",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed312-82c5ce5b3c"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 500,
+        "end": 2500,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed312-82c5ce5b3c/checkpoints/000500.pt",
+        "checkpoint_sha256": "0d6cebb6b385119227d6498b69f357de062bfc4061f0917a7dce5299bb95130e"
+      },
+      {
+        "source_id": "pathmnist-S2-seed313-7f3d3a5a1d-u0400",
+        "cell": {
+          "run_id": "pathmnist-S2-seed313-7f3d3a5a1d",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S2",
+            "seed": 313,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 1,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "7f3d3a5a1d8c29e5e4676238226f56159e5a37b17c2a34b0785513a44b6bd31a",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed313-7f3d3a5a1d"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 400,
+        "end": 2400,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed313-7f3d3a5a1d/checkpoints/000400.pt",
+        "checkpoint_sha256": "6cb90a95dcfb4fc0e1d00fc94dbe858762debcd9b27668d57f4a2bcd45725fa4"
+      },
+      {
+        "source_id": "pathmnist-S4-seed313-d8b4e06baa-u0500",
+        "cell": {
+          "run_id": "pathmnist-S4-seed313-d8b4e06baa",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S4",
+            "seed": 313,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 4,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "d8b4e06baaca009b78f3371dc5cd0c63c5cb1ea9412b2b3002643238fdd101c5",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed313-d8b4e06baa"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 500,
+        "end": 2500,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed313-d8b4e06baa/checkpoints/000500.pt",
+        "checkpoint_sha256": "e566b376c9862325e4c91abac6758019abd6bbef86b77b69f0da47a6b59e5afb"
+      },
+      {
+        "source_id": "pathmnist-S2-seed314-24a676b7a1-u0500",
+        "cell": {
+          "run_id": "pathmnist-S2-seed314-24a676b7a1",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S2",
+            "seed": 314,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 1,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "24a676b7a1924b034d8a7743a835eda9ea1cf2b28e471104da0cc8f39643519b",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed314-24a676b7a1"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 500,
+        "end": 2500,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed314-24a676b7a1/checkpoints/000500.pt",
+        "checkpoint_sha256": "20b15813ed6076ddc72a8b19caa47c139045b0de6c265096684960649d5b118d"
+      },
+      {
+        "source_id": "pathmnist-S4-seed315-23d3fcb663-u0500",
+        "cell": {
+          "run_id": "pathmnist-S4-seed315-23d3fcb663",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S4",
+            "seed": 315,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 4,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "23d3fcb663b86ac42f301178f551ce1a6fe5e072416e2eb5718f74972ae9027a",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed315-23d3fcb663"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 500,
+        "end": 2500,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed315-23d3fcb663/checkpoints/000500.pt",
+        "checkpoint_sha256": "17a2889b371eb812f3542adc6b5c9cbb981ae81be257daf195cba457eca306e7"
+      },
+      {
+        "source_id": "pathmnist-S2-seed317-1612a5c9cb-u1700",
+        "cell": {
+          "run_id": "pathmnist-S2-seed317-1612a5c9cb",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S2",
+            "seed": 317,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 1,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "1612a5c9cba1120209824c295183f61283f2c57827d2e3b1a80a0cd3d43c306d",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed317-1612a5c9cb"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 1700,
+        "end": 3700,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed317-1612a5c9cb/checkpoints/001700.pt",
+        "checkpoint_sha256": "291464c5d8ac6e6645dcdbafad3e25b79c0c14f6d5ea7e91bde9d608fef16583"
+      },
+      {
+        "source_id": "pathmnist-S4-seed318-7ae85a24a5-u0500",
+        "cell": {
+          "run_id": "pathmnist-S4-seed318-7ae85a24a5",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S4",
+            "seed": 318,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 4,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "7ae85a24a516f34d232f2e49bb47a1bf8ed323a69b5ef48bc9bf3e87430b910c",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed318-7ae85a24a5"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 500,
+        "end": 2500,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed318-7ae85a24a5/checkpoints/000500.pt",
+        "checkpoint_sha256": "9d7fbe685de11155ea3c4c1a96f62c8ec625e7d5338bd3ae143677d22c7c6637"
+      },
+      {
+        "source_id": "pathmnist-S2-seed318-c4d6716434-u1000",
+        "cell": {
+          "run_id": "pathmnist-S2-seed318-c4d6716434",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S2",
+            "seed": 318,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 1,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "c4d671643494ca9c566bbfed5452908713f635779f35a2c4c1df39e16dae0db0",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed318-c4d6716434"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 1000,
+        "end": 3000,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S2-seed318-c4d6716434/checkpoints/001000.pt",
+        "checkpoint_sha256": "b9de5fc10a62fa70e9d504a0d8c0d7dd56465e5df64c43908e03483f80a70099"
+      },
+      {
+        "source_id": "pathmnist-S4-seed321-0d6971cb60-u0800",
+        "cell": {
+          "run_id": "pathmnist-S4-seed321-0d6971cb60",
+          "config": {
+            "protocol": "2.0",
+            "phase": "E2 fresh mucus pulse follow-up",
+            "dataset": "pathmnist",
+            "scenario": "S4",
+            "seed": 321,
+            "size": 64,
+            "architecture": "cnn-32-64-128-gap",
+            "scale": 4,
+            "method": "AdamW",
+            "batch": 128,
+            "eval_batch": 128,
+            "budget": 5000,
+            "every": 100,
+            "lr": 0.001,
+            "decay": 0.01,
+            "device": "mps",
+            "precision": "float32",
+            "augmentation": "none",
+            "train_fit": 0.98,
+            "persistence": 3
+          },
+          "config_sha256": "0d6971cb60ca0e32d5f235c3606b7176a36bca4884965ef3be798c669ddfa91f",
+          "wave": "core",
+          "directory": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed321-0d6971cb60"
+        },
+        "classes": [
+          "MUC"
+        ],
+        "start": 800,
+        "end": 2800,
+        "pulse_updates": 500,
+        "checkpoint": "runs/path-mucus-phase2/baseline/pathmnist-S4-seed321-0d6971cb60/checkpoints/000800.pt",
+        "checkpoint_sha256": "be573afe71b4c3e3a2d9176200d9f272b57c30652a6bad6cf2ff4e58d4b4d0f7"
+      }
+    ]
+  }
+}

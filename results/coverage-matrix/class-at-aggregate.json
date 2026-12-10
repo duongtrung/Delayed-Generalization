@@ -1,0 +1,32 @@
+{
+  "ADI": {
+    "runs": 16,
+    "seed_pairs": 8,
+    "below_at_aggregate": 0,
+    "class_onset_after": 0,
+    "class_confirm_after": 0,
+    "positive_lag": 0,
+    "training_confirmed_still_waiting": 0,
+    "median_remaining_steps_to_onset": null
+  },
+  "MUC": {
+    "runs": 16,
+    "seed_pairs": 8,
+    "below_at_aggregate": 4,
+    "class_onset_after": 8,
+    "class_confirm_after": 11,
+    "positive_lag": 13,
+    "training_confirmed_still_waiting": 8,
+    "median_remaining_steps_to_onset": 250.0
+  },
+  "NORM": {
+    "runs": 16,
+    "seed_pairs": 8,
+    "below_at_aggregate": 11,
+    "class_onset_after": 13,
+    "class_confirm_after": 14,
+    "positive_lag": 14,
+    "training_confirmed_still_waiting": 9,
+    "median_remaining_steps_to_onset": 1100
+  }
+}
