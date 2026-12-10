@@ -1,6 +1,6 @@
 # When Accuracy Hides Delayed Generalization
 
-This repository accompanies the AMI manuscript. Its class monitor asks whether a model recognizes a class consistently in training while recall on a separate control set remains low. A third, scoring set measures when that class catches up. The study also tests whether a brief increase in weight decay at a warning helps. [Paper](output/pdf/ami2027.pdf) · [LaTeX source](manuscript/ami2027.tex)
+This repository accompanies the AMI manuscript. Its class monitor asks whether a model recognizes a class consistently in training while recall on a separate control set remains low. A third, scoring set measures when that class catches up. The study also tests whether a brief increase in weight decay at a warning helps.
 
 ## Reproduce the paper from recorded measurements
 
