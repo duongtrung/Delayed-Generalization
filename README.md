@@ -4,7 +4,7 @@ This repository accompanies the AMI manuscript. Its class monitor asks whether a
 
 ## Reproduce the paper from recorded measurements
 
-Run the following from the repository root on macOS or Linux. The recorded environment used Python 3.13.5. The analysis uses the bundled observations and runs on a CPU. Tectonic is needed only for PDF compilation. [Pinned Python environment](requirements.txt) · [Standalone TeX instructions](manuscript/README.md)
+Run the following from the repository root on macOS or Linux. The recorded environment used Python 3.13.5. The analysis uses the bundled observations and runs on a CPU. Tectonic is needed only for PDF compilation. [Pinned Python environment](requirements.txt)
 
 ~~~sh
 python3.13 -m venv .venv
@@ -16,8 +16,6 @@ python -m unittest discover -v
 ~~~
 
 `figure1` replays the class alarm in order using training and control confusion counts. It independently computes overall balanced accuracy from all nine scoring classes, checks the plotted per-class counts at every observation and locates the first three qualifying checks. In the example, the overall target is 78.83%. The average reaches 79.72%, 80.88% and 82.02% at steps 500, 600 and 700. At step 700 the model recognizes 276 of 438 normal colon lining images (63.01%). The class criterion requires three readings at or above 75%. Training onset is 600, the warning is at 800, scoring onset is 1,500 and scoring confirmation is 1,700. This gives a 900-step delay and a 700-step warning lead. The command also applies a five-check criterion to both recall curves as an exploratory comparison for this run. [Onsets, confirmations and delays under both rules](results/path-class-replication/figure1-streak-length.csv)
-
-`paper` regenerates both TeX result fragments, the three published figures, the per-class counts at overall confirmation and the transfer alarm timing table. Its inputs are the included audited outcomes and per-check observations. The PDF is written to `output/pdf/ami2027.pdf`. Omit `--pdf` to regenerate the inputs alone. PDF metadata and rendering can depend on the local TeX installation. To verify an untouched download on macOS, run `shasum -a 256 -c SHA256SUMS` before rebuilding.
 
 For RQ2, `paper` also compares the registered three-check rule with an exploratory five-check rule for mucus and normal colon lining. It recomputes when training and scoring first sustained 75% recall for each of the eight seed pairs at standard and enlarged initialization. A seed counts for a class only when training reached the target first at both scales. [Run-level onsets and delays](results/path-class-replication/cohort-streak-events.csv) · [Paired counts and delay summaries](results/path-class-replication/cohort-streak-summary.json)
 
